@@ -6,7 +6,7 @@
 
 That is why we share NeoMundi’s architecture in depth.
 
-**Public product architecture · 2026-11-16.** A technical map of the customer-facing product: interfaces, contracts, observable data flows, evidence and limitations. Internal deployment details and operational findings are deliberately excluded.
+**Public product architecture · 2026-11-29.** A technical map of the customer-facing product: interfaces, contracts, observable data flows, evidence and limitations. Internal deployment details and operational findings are deliberately excluded.
 
 **INSTALL → TRACE → MEASURE → VERIFY → ACT** · 🟢 Available · 🟡 Partial / scoped · 🔴 Not available
 
