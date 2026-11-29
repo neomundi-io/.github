@@ -22,7 +22,9 @@ Les diagrammes représentent les **flux fonctionnels**, pas la topologie des ser
 **Mesurez le comportement des IA en continu.**  
 **Générez des preuves vérifiables à la demande.**
 
-**Une couche de mesure. De multiples cas d’usage. De multiples infrastructures.**
+**Une couche de mesure.**  
+**De multiples cas d’usage.**  
+**De multiples infrastructures.**
 
 Expérience cible : les capacités disponibles sont détaillées ci-dessous.
 
