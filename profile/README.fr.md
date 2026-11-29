@@ -3,25 +3,21 @@
 [![Français](https://img.shields.io/badge/FR-Fran%C3%A7ais-2563eb?style=flat-square)](README.fr.md) · [![English](https://img.shields.io/badge/EN-English-2563eb?style=flat-square)](README.md)
 
 # NeoMundi
-### Savoir ce que fait votre IA. Prouver ce qui s'est passé.
+### Des preuves vérifiables du comportement de vos IA.
 
-**Moins de suppositions. Plus de preuves.**
+**Connectez une fois. Mesurez en continu. Générez des preuves à la demande.**
 
-**Mesurez le comportement de vos IA en exécution. Surveillez-le en continu au fil des interactions. Pilotez vos systèmes à partir de mesures et de preuves vérifiables.**
+NeoMundi associe mesure en exécution, traçabilité et provenance pour documenter vos systèmes d'IA sans remplacer votre infrastructure existante.
 
-La mesure en exécution s'appuie sur les interactions instrumentées, avec une mesure REST après appel et un proxy de génération SSE. Les politiques opérationnelles et leur application restent du ressort de l'application intégratrice.
+**Evidence Packs** — EU AI Act, ISO et due diligence : une même infrastructure pour soutenir vos audits, votre supervision et vos démarches de conformité.
 
-**Un client conteste une réponse de votre IA. Pouvez-vous reconstruire ce qui s'est passé et présenter des éléments contrôlables ?**
-NeoMundi transforme les interactions IA instrumentées en **observations auditables**, en signaux comportementaux mesurables avec leur provenance et en preuves techniques vérifiables indépendamment.
-Les contrôles publics pris en charge ne nécessitent aucun compte NeoMundi.
-
-*Une primitive de mesure. De multiples applications. De multiples infrastructures.*
+*Une infrastructure de mesure. De multiples applications. De multiples environnements IA.*
 
 **INSTALL → TRACE → MEASURE → VERIFY → ACT**
 
 [![Version PyPI](https://img.shields.io/pypi/v/neomundi?style=flat-square&label=pip%20install%20neomundi)](https://pypi.org/project/neomundi/)
 [![API de mesure](https://img.shields.io/badge/API-REST%20%2B%20SSE-2563eb?style=flat-square)](https://github.com/neomundi-io/neomundi-runtime-measurement)
-[![Intégrations](https://img.shields.io/badge/Int%C3%A9grations-7%20frameworks-7c3aed?style=flat-square)](https://github.com/neomundi-io/neomundi-integrations)
+[![Intégrations](https://img.shields.io/badge/Int%C3%A9grations-Catalogue-7c3aed?style=flat-square)](https://github.com/neomundi-io/neomundi-integrations)
 [![Evidence](https://img.shields.io/badge/Evidence-v%C3%A9rificateur%20ind%C3%A9pendant-D4A545?style=flat-square)](https://github.com/neomundi-io/neomundi-evidence-gateway)
 [![Station](https://img.shields.io/badge/Station-campagnes-0f766e?style=flat-square)](https://github.com/neomundi-io/neomundi-station-public)
 [![Cas d'usage](https://img.shields.io/badge/Cas_d'usage-Explorer-64748b?style=flat-square)](https://github.com/neomundi-io/neomundi-use-cases)
@@ -34,6 +30,12 @@ Les contrôles publics pris en charge ne nécessitent aucun compte NeoMundi.
 </div>
 
 ---
+
+## Evidence Packs
+
+Le premier pack, **EU AI Act**, vise à assembler les observations runtime, leur provenance et les preuves disponibles dans un dossier structuré, avec un périmètre explicite, des correspondances à un référentiel versionné et les limites documentaires. Un exemple téléchargeable est prévu.
+
+Les packs ISO et due diligence constituent les prochaines extensions. Un Evidence Pack soutient le travail d'audit et de conformité ; il ne constitue ni une certification ni une déclaration de conformité.
 
 ## Le problème
 
@@ -111,7 +113,7 @@ curl https://api.neomundi.io/v1/contracts/govern-rest-1.0.json
 
 ## Vous utilisez déjà LangChain, LiteLLM, MLflow, OpenTelemetry, Langfuse, le SDK OpenAI Agents ou le Microsoft Agent Framework ?
 
-**Intégrez NeoMundi à votre pile d'IA existante.** Une API de mesure. Sept intégrations. Des preuves vérifiables.
+**Intégrez NeoMundi à votre pile d'IA existante.** Une API de mesure. Des intégrations publiées. Des preuves vérifiables.
 
 Vous n'écrivez pas un appel de mesure par point d'appel. Vous attachez la mesure là où votre pile
 possède déjà un point d'accroche — un rappel, un gestionnaire de rappels, un processeur de spans,
@@ -148,7 +150,7 @@ ce qu'elle affirme. Sinon la PR ne passe pas.
 | **SDK Python** | Transporte et expose les mesures. N'embarque aucun seuil et ne dérive aucun verdict — l'interprétation reste dans votre application. | [SDK](https://github.com/neomundi-io/neomundi-python-sdk) · [PyPI](https://pypi.org/project/neomundi/) |
 | **API de mesure** | Mesure, conserve, exporte et signe. REST post-call et proxy de génération SSE. | [Runtime Measurement](https://github.com/neomundi-io/neomundi-runtime-measurement) · [Démarrage](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md) |
 | **Contrat d'interopérabilité RGC** | Interface JSON publiée pour transmettre des mesures runtime signées et versionnées à des systèmes indépendants. Le système destinataire vérifie et applique sa propre politique ; le contrat ne donne aucune autorité d'exécution. | [Contrat RGC · schémas, exemples et vérification](https://github.com/neomundi-io/neomundi-measurement-interoperability) |
-| **Intégrations** | Attacher la mesure là où votre framework possède déjà un point d'accroche. Sept paquets publiés, chacun avec un niveau de preuve *calculé* et ses refus nommés. | [Bibliothèque d'intégrations](https://github.com/neomundi-io/neomundi-integrations) · [Catalogue](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG_FR.md) |
+| **Intégrations** | Attacher la mesure là où votre framework possède déjà un point d'accroche. Paquets publiés, chacun avec un niveau de preuve *calculé* et ses refus nommés. | [Bibliothèque d'intégrations](https://github.com/neomundi-io/neomundi-integrations) · [Catalogue](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG_FR.md) |
 | **MCP** | Accéder à la mesure depuis les assistants d'IA et l'outillage d'agents, avec validation des contrats de réponse. | [Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) |
 | **Evidence** | Vérification indépendante : intégrité d'archive, liens entre artefacts, attestations Ed25519. Rapporte ce qui est démontré **et ce qui n'est pas éprouvé**. | [Gateway Evidence](https://github.com/neomundi-io/neomundi-evidence-gateway) · [Guide du vérificateur](https://github.com/neomundi-io/neomundi-evidence-gateway/blob/main/verifier/README.md) |
 | **Station** | Campagnes contrôlées : exécuter, conserver, capturer le contexte et la provenance, exporter des enregistrements auditables. | [Station](https://github.com/neomundi-io/neomundi-station-public) · [Guide pilote](https://github.com/neomundi-io/neomundi-station-public/blob/main/START_HERE.md) |
@@ -165,7 +167,7 @@ et l'audit sur lequel elle repose, affirmation par affirmation :
 |---|---|---|
 | **AUDIT** — reconstituer, examiner, prouver | **Disponible aujourd'hui** | Une observation récupérable, la provenance par signal, l'export PDF / JSON / CSV, et deux routes de vérification publiques qui n'exigent aucune clé |
 | **SLA** — surveiller, qualifier les écarts | **Feuille de route** | La matière première existe ; il n'y a ni moteur de seuil, ni alerte, ni mesure de dérive. Ce n'est pas un produit aujourd'hui. |
-| **EU AI Act** — alimenter un dossier de conformité | **Feuille de route** | Provenance, contrats signés et observations récupérables sont de véritables entrées techniques. Il n'y a ni pack, ni revendication de couverture article par article. |
+| **EU AI Act** — documenter les preuves techniques | **Pack en préparation** | Observations, provenance et contrats signés ; dossier structuré sans verdict de conformité. |
 
 La qualification des signaux et les tests d'évaluateurs étendus sont des directions de
 développement, pas des fonctionnalités. Les mesures soutiennent la supervision humaine et les
