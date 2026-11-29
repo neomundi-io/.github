@@ -115,7 +115,7 @@ curl https://api.neomundi.io/v1/contracts/govern-rest-1.0.json
 [Known limitations](https://github.com/neomundi-io/neomundi-python-sdk/blob/main/KNOWN_LIMITATIONS.md)
 
 
-## Already using LangChain, LiteLLM, MLflow, OpenTelemetry, Langfuse, the OpenAI Agents SDK or the Microsoft Agent Framework?
+## Already using LangChain, LiteLLM, MLflow, OpenTelemetry, Langfuse, Google ADK, the OpenAI Agents SDK or the Microsoft Agent Framework?
 
 **Integrate with your existing AI stack.** One measurement API. Published integrations. Verifiable evidence.
 
@@ -137,6 +137,10 @@ invented to fill a gap: a count the provider never published is reported as abse
 ```sh
 pip install langchain-neomundi
 ```
+
+The table lists the hosts whose integration carries evidence level **E2**. The library also
+publishes integrations at **E1**; the generated catalogue below holds the full list and every level,
+and it is the only surface that keeps a count.
 
 **The evidence level is computed, not claimed.** An integration that advertises **E2** carries a
 proof under `evidence/` that CI opens and reads, and whose numbers must agree with what it asserts.
