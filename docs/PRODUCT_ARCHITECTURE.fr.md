@@ -47,7 +47,7 @@ Voici ce que cette promesse signifie — et ne signifie pas — aujourd'hui :
 flowchart TB
   BASE["SOCLE — interfaces publiées, contrats, observations, preuves vérifiables"]
   L2["NIVEAU 2 — les cinq étapes<br/>INSTALL 🟢 · TRACE 🟡 · MEASURE 🟢 · VERIFY 🟢 · ACT 🟡"]
-  L3["NIVEAU 3 — bénéfices métier<br/>AUDIT 🟢 commercialisable · SLA 🔴 non disponible · EU AI Act 🟡 dossier en préparation"]
+  L3["NIVEAU 3 — bénéfices métier<br/>AUDIT 🟢 commercialisable · SLA 🔴 non disponible · EU AI Act 🟡 démo publiée, offre en préparation"]
   TOP["PROMESSE — Connecter. Mesurer. Générer des preuves."]
   BASE --> L2 --> L3 --> TOP
   TOP -. "chaque promesse repose sur une capacité observable" .-> BASE
@@ -245,15 +245,32 @@ Trois cas d'usage prioritaires :
 
 - **AUDIT 🟢 commercialisable aujourd'hui.** Observations récupérables, provenance par signal, exports et deux routes publiques de vérification sans clé. Limites : pas de chronologie rejouable ni d'écran de détail par observation à ce stade.
 - **SLA 🔴 non commercialisable.** Pas de seuils, d'alertes ni de mesure de dérive. Les données de base existent ; pas le produit de surveillance.
-- **EU AI Act 🟡 préparation, sans promesse de conformité.** Provenance, contrats signés et observations récupérables constituent des éléments techniques utiles. Le pack EU AI Act vise à structurer ces éléments ; sa publication et sa qualification finale restent distinctes. Aucun verdict de conformité.
+- **EU AI Act 🟡 — une démonstration publiée, pas une offre client.** Provenance, contrats signés et
+  observations récupérables constituent des éléments techniques utiles, et un **pack réel bâti sur
+  248 observations instrumentées est publié, téléchargeable et contrôlable** :
+  [démonstration](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/). 🔴 Ce qui reste 🟡, c'est l'**offre client** : un engagement client exige son
+  propre périmètre, sa propre instrumentation et sa propre qualification. Aucun verdict de
+  conformité, dans les deux cas.
 
-À ne pas présenter comme disponibles : qualification des signaux, tests Cohere et dossier EU AI Act.
+À ne pas présenter comme disponibles : qualification des signaux, tests Cohere, et une **offre
+client** EU AI Act opérationnelle. ⚠ Le pack de démonstration n'est pas visé par cette phrase — il
+existe et peut être montré ; voir le §6 pour ce qu'il établit et ce qu'il n'établit pas.
 
 ---
 
 ### Evidence Packs — résultat documentaire cible
 
-Le premier pack concerne la documentation EU AI Act ; ISO et due diligence sont des extensions prévues. Le parcours cible assemble les observations, leur provenance, les preuves disponibles et les limites de couverture dans un rapport lisible et un dossier exploitable par machine. La vérification indépendante porte sur les artefacts pris en charge. Le rapport et l'archive téléchargeables ne seront annoncés comme disponibles qu'après qualification publique. Aucun verdict ni certification de conformité.
+Le premier pack concerne la documentation EU AI Act ; ISO et due diligence sont des extensions prévues. Le parcours assemble les observations, leur provenance, les preuves disponibles et les limites de couverture dans un rapport lisible et un dossier exploitable par machine. Aucun verdict ni certification de conformité.
+
+🟢 **Publié et vérifié le 2026-11-29** — [démonstration interactive](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/), PDF de direction, rapport de preuve détaillé, pack complet et manifeste SHA-256. Les tailles et empreintes servies concordent exactement avec le manifeste ; le `checksums.sha256` interne du pack vérifie 6/6 ; les observations échantillonnées rendent `valid` / `signature_valid` par la route sans clé.
+
+🔴 **Trois frontières qui doivent voyager avec toute mention du pack.**
+
+1. **Le vérificateur indépendant en ligne de commande ne couvre pas ce format.** `neomundi-evidence-verify` lit des *archives* Evidence (`station.export.campagne/1`…`/4`, `neomundi.evidence.med-demo/1`). Le dossier déclare `neomundi.evidence.dossier/1` et le vérificateur rend `FAIL · schéma inconnu`, code `1`. Ne jamais présenter le pack comme vérifié par lui.
+2. **Le `checksums.sha256` interne du pack n'est pas un point d'ancrage.** Il voyage dans l'archive : une réécriture cohérente — altérer un membre et recalculer ce fichier — le passe. Mesuré. Les ancrages sont l'empreinte publiée hors de l'archive et la signature Ed25519 par observation.
+3. **Dans ce dossier, 0 des 30 exigences ne sont entièrement documentées par la mesure, et aucune des 30 correspondances n'a été relue par un juriste.** Ce sont des résultats, et ils sont écrits sur la page.
+
+La règle 10 continue de s'appliquer au-delà de ce paragraphe : l'*offre client* s'écrit au futur, sans date.
 
 ## 7. Parcours de démonstration de référence
 
