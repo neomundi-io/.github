@@ -5,13 +5,17 @@
 # NeoMundi
 ### Verifiable evidence of AI behavior.
 
-**Connect once. Measure continuously. Generate evidence on demand.**
+**Connect your existing AI stack.**  
+**Measure AI behavior continuously.**  
+**Generate verifiable evidence on demand.**
 
 NeoMundi combines runtime measurement, traceability and provenance to document AI systems without replacing your existing infrastructure.
 
 **Evidence Packs** — EU AI Act, ISO and due diligence: one infrastructure to support audits, oversight and compliance work.
 
-*One measurement infrastructure. Multiple applications. Multiple AI environments.*
+**One measurement layer.**  
+**Multiple use cases.**  
+**Multiple infrastructures.**
 
 **INSTALL → TRACE → MEASURE → VERIFY → ACT**
 
@@ -201,5 +205,9 @@ These relationships do not imply certification or endorsement of scientific resu
 <div align="center">
 
 **[Explore NeoMundi](https://neomundi.io)** · **[Use cases](https://github.com/neomundi-io/neomundi-use-cases)** · **[Discuss a pilot](mailto:contact@neomundi.io)**
+
+**Sophisticated technology.**  
+**Simple experience.**  
+**Verifiable evidence.**
 
 </div>

@@ -5,13 +5,17 @@
 # NeoMundi
 ### Des preuves vérifiables du comportement de vos IA.
 
-**Connectez une fois. Mesurez en continu. Générez des preuves à la demande.**
+**Connectez votre infrastructure IA existante.**  
+**Mesurez le comportement des IA en continu.**  
+**Générez des preuves vérifiables à la demande.**
 
 NeoMundi associe mesure en exécution, traçabilité et provenance pour documenter vos systèmes d'IA sans remplacer votre infrastructure existante.
 
 **Evidence Packs** — EU AI Act, ISO et due diligence : une même infrastructure pour soutenir vos audits, votre supervision et vos démarches de conformité.
 
-*Une infrastructure de mesure. De multiples applications. De multiples environnements IA.*
+**Une couche de mesure.**  
+**De multiples cas d’usage.**  
+**De multiples infrastructures.**
 
 **INSTALL → TRACE → MEASURE → VERIFY → ACT**
 
@@ -202,5 +206,9 @@ Ces relations n'impliquent aucune certification ni validation de résultats scie
 <div align="center">
 
 **[Découvrir NeoMundi](https://neomundi.io)** · **[Cas d'usage](https://github.com/neomundi-io/neomundi-use-cases)** · **[Discuter d'un pilote](mailto:contact@neomundi.io)**
+
+**Une technologie sophistiquée.**  
+**Une expérience simple.**  
+**Des preuves vérifiables.**
 
 </div>
