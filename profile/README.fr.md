@@ -19,12 +19,15 @@ NeoMundi associe mesure en exécution, traçabilité et provenance pour document
 
 **INSTALL → TRACE → MEASURE → VERIFY → ACT**
 
+[![Evidence Pack EU AI Act](https://img.shields.io/badge/EU_AI_Act-d%C3%A9monstration_Evidence_Pack-D4A545?style=flat-square)](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/)
 [![Version PyPI](https://img.shields.io/pypi/v/neomundi?style=flat-square&label=pip%20install%20neomundi)](https://pypi.org/project/neomundi/)
 [![API de mesure](https://img.shields.io/badge/API-REST%20%2B%20SSE-2563eb?style=flat-square)](https://github.com/neomundi-io/neomundi-runtime-measurement)
 [![Intégrations](https://img.shields.io/badge/Int%C3%A9grations-Catalogue-7c3aed?style=flat-square)](https://github.com/neomundi-io/neomundi-integrations)
 [![Evidence](https://img.shields.io/badge/Evidence-v%C3%A9rificateur%20ind%C3%A9pendant-D4A545?style=flat-square)](https://github.com/neomundi-io/neomundi-evidence-gateway)
 [![Station](https://img.shields.io/badge/Station-campagnes-0f766e?style=flat-square)](https://github.com/neomundi-io/neomundi-station-public)
 [![Cas d'usage](https://img.shields.io/badge/Cas_d'usage-Explorer-64748b?style=flat-square)](https://github.com/neomundi-io/neomundi-use-cases)
+
+**[Voir l'Evidence Pack EU AI Act](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/)** · **[Le télécharger et le vérifier](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/#verify)** · **[Vérificateur indépendant](https://github.com/neomundi-io/neomundi-evidence-gateway/tree/main/verifier)**
 
 **[Voir une démo](https://neomundi.io/fr/demo/)** · **[Démarrage rapide](#démarrage-rapide)** · **[Explorer les cas d'usage](https://github.com/neomundi-io/neomundi-use-cases)** · **[Créer un compte](https://controltower.neomundi.io/welcome)**
 
@@ -37,7 +40,23 @@ NeoMundi associe mesure en exécution, traçabilité et provenance pour document
 
 ## Evidence Packs
 
-Le premier pack, **EU AI Act**, vise à assembler les observations runtime, leur provenance et les preuves disponibles dans un dossier structuré, avec un périmètre explicite, des correspondances à un référentiel versionné et les limites documentaires. Un exemple téléchargeable est prévu.
+Le premier pack, **EU AI Act**, assemble les observations runtime, leur provenance et les preuves disponibles dans un dossier structuré, avec un périmètre explicite, des correspondances à un référentiel versionné et les limites documentaires.
+
+🟢 **Un exemple réel est publié, et vous pouvez le démonter.**
+**[Démonstration interactive →](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/)** · **[Télécharger et vérifier →](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/#verify)**
+
+Bâti sur **248 observations instrumentées** d'un dossier gelé, mesurées en version de mesure `3.5.0`. Il porte un PDF de direction, un rapport de preuve détaillé, le pack complet lisible par machine et un manifeste SHA-256. Sans compte, sans clé d'API, sans appel facturé.
+
+| Ce que vous pouvez contrôler | Avec quoi | État |
+|---|---|---|
+| les octets téléchargés sont ceux publiés | le manifeste SHA-256 — dans votre navigateur, ou `sha256sum` | 🟢 |
+| l'enregistrement a été émis par cet instrument et n'a pas été altéré | `GET /v1/rgc/verify/{request_id}` — **sans clé, sans compte** | 🟢 |
+| les membres de l'archive sont cohérents entre eux | `sha256sum -c checksums.sha256` dans le pack | 🟢 — et ce **n'est pas** une preuve d'origine |
+| un vérificateur indépendant en ligne de commande couvre ce format de dossier | `neomundi-evidence-verify` | 🔴 **pas encore** — il lit des *archives* Evidence, pas le schéma de dossier |
+
+⚠ **C'est un pack de démonstration, pas une offre client.** Il montre le livrable sur un dossier documenté et gelé ; un engagement client exige son propre périmètre, sa propre instrumentation et sa propre qualification.
+
+🔴 Dans ce dossier, **0 des 30 exigences ne sont entièrement documentées par la mesure**, et **aucune des 30 correspondances n'a été relue par un juriste**. Ce sont des résultats, écrits sur la page, pas des oublis.
 
 Les packs ISO et due diligence constituent les prochaines extensions. Un Evidence Pack soutient le travail d'audit et de conformité ; il ne constitue ni une certification ni une déclaration de conformité.
 
@@ -175,7 +194,7 @@ et l'audit sur lequel elle repose, affirmation par affirmation :
 |---|---|---|
 | **AUDIT** — reconstituer, examiner, prouver | **Disponible aujourd'hui** | Une observation récupérable, la provenance par signal, l'export PDF / JSON / CSV, et deux routes de vérification publiques qui n'exigent aucune clé |
 | **SLA** — surveiller, qualifier les écarts | **Feuille de route** | La matière première existe ; il n'y a ni moteur de seuil, ni alerte, ni mesure de dérive. Ce n'est pas un produit aujourd'hui. |
-| **EU AI Act** — documenter les preuves techniques | **Pack en préparation** | Observations, provenance et contrats signés ; dossier structuré sans verdict de conformité. |
+| **EU AI Act** — documenter les preuves techniques | **Pack de démonstration disponible** · offre client en préparation | Observations, provenance et contrats signés ; dossier structuré sans verdict de conformité. [Le voir, le télécharger, le vérifier](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/). |
 
 La qualification des signaux et les tests d'évaluateurs étendus sont des directions de
 développement, pas des fonctionnalités. Les mesures soutiennent la supervision humaine et les

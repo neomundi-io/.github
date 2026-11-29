@@ -50,7 +50,7 @@ It is written here as a direction, and marked 🟡/🔴 throughout. Do not sell 
 flowchart TB
   BASE["BASE — published interfaces, contracts, observations, verifiable evidence"]
   L2["LEVEL 2 — the five steps<br/>INSTALL 🟢 · TRACE 🟡 · MEASURE 🟢 · VERIFY 🟢 · ACT 🟡"]
-  L3["LEVEL 3 — business outcomes<br/>AUDIT 🟢 sellable · SLA 🔴 not yet · EU AI Act 🟡 pack preparation"]
+  L3["LEVEL 3 — business outcomes<br/>AUDIT 🟢 sellable · SLA 🔴 not yet · EU AI Act 🟡 demo published, offer in preparation"]
   TOP["PROMISE — Connect. Measure. Generate evidence."]
   BASE --> L2 --> L3 --> TOP
   TOP -. "each claim backed by an observable capability" .-> BASE
@@ -273,16 +273,31 @@ Three priority use cases:
   key-free verification routes. Say the limits: no replayable timeline, no detail screen yet.
 - **SLA 🔴 not sellable.** No thresholds, no alerting, no drift measure. The raw material exists;
   the product does not.
-- **EU AI Act 🟡 prepare, never promise.** Provenance, signed contracts and retrievable observations
-  are genuine inputs. The EU AI Act pack is designed to structure these inputs; public release and final qualification remain separate. No compliance verdict.
+- **EU AI Act 🟡 — a published demonstration, not a client offer.** Provenance, signed contracts and
+  retrievable observations are genuine inputs, and a **real pack built from 248 instrumented
+  observations is published, downloadable and checkable**: [demonstration](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/).
+  🔴 What is still 🟡 is the **client offer**: a client engagement needs its own scope, its own
+  instrumentation and its own qualification. No compliance verdict, in either case.
 
-Planned and **not** to be presented as available: signal qualification, Cohere tests, EU AI Act pack.
+Planned and **not** to be presented as available: signal qualification, Cohere tests, and an
+operational EU AI Act **client offer**. ⚠ The demonstration pack is not covered by that sentence —
+it exists and may be shown; see §6 below for what it does and does not establish.
 
 ---
 
 ### Evidence Packs — target documentary outcome
 
-The first pack addresses EU AI Act documentation; ISO and due diligence are planned extensions. The target workflow assembles observations, provenance, available evidence and coverage limitations into a readable report and machine-readable bundle. Independent verification applies to supported artifacts. Downloadable reports and archives will be advertised as available only after public qualification. No compliance verdict or certification.
+The first pack addresses EU AI Act documentation; ISO and due diligence are planned extensions. The workflow assembles observations, provenance, available evidence and coverage limitations into a readable report and machine-readable bundle. No compliance verdict or certification.
+
+🟢 **Published and verified on 2026-11-29** — [interactive demonstration](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/), executive PDF, detailed evidence report, the complete pack and a SHA-256 manifest. Byte counts and digests served match the manifest exactly; the pack's internal `checksums.sha256` verifies 6/6; sampled observations verify `valid` / `signature_valid` through the keyless route.
+
+🔴 **Three boundaries that must travel with any mention of it.**
+
+1. **The independent CLI verifier does not cover this format.** `neomundi-evidence-verify` reads Evidence *archives* (`station.export.campagne/1`…`/4`, `neomundi.evidence.med-demo/1`). The dossier declares `neomundi.evidence.dossier/1` and the verifier returns `FAIL · schema unknown`, exit `1`. Never present the pack as verified by it.
+2. **The pack's internal `checksums.sha256` is not an anchor.** It travels inside the archive: a coherent rewrite — alter a member and recompute that file — passes it. Measured. The anchors are the digest published outside the archive and the Ed25519 signature per observation.
+3. **In that dossier, 0 of 30 requirements are fully documented by measurement, and none of the 30 mappings has been reviewed by a lawyer.** Those are results and are stated on the page.
+
+Rule 10 still applies to everything beyond this paragraph: the *client offer* is written in the future tense, with no date.
 
 ## 7. Demonstration reference journey
 
