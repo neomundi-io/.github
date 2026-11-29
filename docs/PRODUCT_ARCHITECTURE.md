@@ -20,7 +20,15 @@ The diagrams are functional maps, not a disclosure of internal service topology.
 
 ## 1. Product promise
 
-**Connect your AI application. Trace every interaction. Measure its behavior. Verify the evidence.**
+**Connect your existing AI stack.**  
+**Measure AI behavior continuously.**  
+**Generate verifiable evidence on demand.**
+
+**One measurement layer.**  
+**Multiple use cases.**  
+**Multiple infrastructures.**
+
+Target experience: available capabilities are detailed below.
 
 **Runtime measurement provides a foundation for monitoring and operational decision support by integrating systems.**
 
@@ -30,7 +38,7 @@ What that sentence is allowed to mean today, and nothing more:
 
 | Promise fragment | What backs it | What it does not mean |
 |---|---|---|
-| *Connect your AI application* | `pip install neomundi` → 2.2.0; one dependency; explicit host. **Six framework hooks are published on PyPI** 🟢 — LangChain, LiteLLM, MLflow, OpenAI Agents SDK, OpenTelemetry, Langfuse, each with a *computed* evidence level | no hook outside those six; no measurement of tool calls or agent steps as such — what is measured is the model call each host reports |
+| *Connect your existing AI stack* | Python SDK and [integration catalogue](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG.md) | No universal compatibility; scope and evidence level are host-specific |
 | *Trace every interaction* | **you** instrument your call; the SDK measures latency, carries your correlation id, and reports what the server acknowledged **and recorded** | there is no trace-only route: a trace is a measured observation, and it is metered |
 | *Measure its behavior* | five signals, each with provenance and an explicit `measured` / `not_measured` state | no threshold, no verdict, no "safe" label — interpretation stays in your application |
 | *Verify the evidence* | the platform re-computes a canonical hash and verifies an Ed25519 signature, through routes that need **no key** | 🔴 it does **not** verify that the AI's answer was true |
@@ -42,8 +50,8 @@ It is written here as a direction, and marked 🟡/🔴 throughout. Do not sell 
 flowchart TB
   BASE["BASE — published interfaces, contracts, observations, verifiable evidence"]
   L2["LEVEL 2 — the five steps<br/>INSTALL 🟢 · TRACE 🟡 · MEASURE 🟢 · VERIFY 🟢 · ACT 🟡"]
-  L3["LEVEL 3 — business outcomes<br/>AUDIT 🟢 sellable · SLA 🔴 not yet · EU AI Act 🟡 inputs only"]
-  TOP["PROMISE — Connect. Trace. Measure. Verify."]
+  L3["LEVEL 3 — business outcomes<br/>AUDIT 🟢 sellable · SLA 🔴 not yet · EU AI Act 🟡 pack preparation"]
+  TOP["PROMISE — Connect. Measure. Generate evidence."]
   BASE --> L2 --> L3 --> TOP
   TOP -. "each claim backed by an observable capability" .-> BASE
   classDef foundation fill:#0f766e,color:#ffffff,stroke:#115e59,stroke-width:2px
@@ -81,7 +89,7 @@ flowchart LR
   end
   subgraph EV["Evidence — separate programs"]
     E1["gateway: verify | attestation"]
-    E2["neomundi-evidence-verify 0.1.0"]
+    E2["neomundi-evidence-verify"]
   end
   A1 --> A2 -->|INSTALL/TRACE| R1
   A2 -->|MEASURE| R2
@@ -107,44 +115,11 @@ flowchart LR
 mandatory — no host is ever assumed. Key format is checked locally so an invalid key cannot consume
 a quota. Typed (`py.typed`). FR/EN documentation in the repo.
 
-### Framework integrations 🟢 for six hosts, 🔴 beyond them
-Six integrations are published, each in
-[`neomundi-io/neomundi-integrations`](https://github.com/neomundi-io/neomundi-integrations),
-each attaching the measurement where the host already has a hook — a callback handler, a
-success callback, a span processor, a trace processor — so an application is instrumented
-without hand-writing a measurement call per site.
+### Framework integrations — availability and qualification by host
 
-| Host | Package | Attachment point | Evidence |
-|---|---|---|---|
-| LangChain | `langchain-neomundi` | `BaseCallbackHandler` | **E2** |
-| LiteLLM | `litellm-neomundi` | gateway success callback | **E2** |
-| MLflow | `mlflow-neomundi` | traced model call | **E2** |
-| OpenAI Agents SDK | `openai-agents-neomundi` | trace processor | **E2** |
-| OpenTelemetry | `otel-neomundi` | span processor | **E2** |
-| Langfuse | `langfuse-neomundi` | scores written on the trace | **E2** |
+The [integration library](https://github.com/neomundi-io/neomundi-integrations) maintains the generated catalogue, installation sources, evidence levels and host-specific limitations. Consult the [current catalogue](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG.md) rather than a frozen inventory here.
 
-**Install source, per [§8](#8-messaging--documentation-rules) rule 8:** all six are on
-**PyPI**, each verified by installing the declared version from the index into a clean
-virtual environment. None requires a GitHub install.
-
-🟢 **The evidence level is computed, not declared.** An integration advertising **E2**
-carries a proof file under `evidence/` that CI opens and reads; the numbers in it must agree
-with the claim, or the pull request does not land. **E2** means real calls executed against
-production and re-read as persisted — not a passing test suite.
-
-🔴 **What this does not mean.** It covers those six hosts and no others. Each measures the
-**model call** its host reports; tool calls and agent steps are not measured as such. Each
-integration states its own bounds in its `LIMITATIONS.md`, and those bounds are part of the
-claim, not a caveat appended to it.
-
-Three refusals are inherited from the SDK and enforced in every one of them: no token count
-is ever invented, so a provider that publishes none yields no observation rather than a zero;
-no exception reaches the host application; and every run yields an explicit outcome, so
-nothing is measured silently and nothing fails silently.
-
-A roadmap of **candidate** hosts — verified names, Python surfaces and tracing hooks, with no
-commitment attached — is published in the library index. Integrations are built and qualified
-one at a time.
+Integrations attach measurement at existing host hooks. Evidence levels are computed from committed proofs; PyPI publication and qualification are separate axes. Each integration's limitations are part of its claim. Measurement of a model call must not be equated with measurement of every agent step.
 
 ### TRACE 🟡
 `client.trace()` (where supported by the installed SDK version) is a context manager around **your** provider call. It measures the latency it can
@@ -195,7 +170,7 @@ Available today: per-observation export (PDF / JSON / CSV), a deterministic publ
 `audit_trail_id`, signed RGC contracts (TIER_03), monthly reports, account audit trails, bulk
 structured export, an event stream and an activity feed.
 
-🔴 Not available: thresholds, alerting, SLA engine, drift detection, EU AI Act pack. The SDK embeds
+🔴 Not available: thresholds, alerting, SLA engine, drift detection. The EU AI Act pack requires separate qualification before public availability. The SDK embeds
 no threshold **by design** — execution authority stays in your application.
 
 ---
@@ -211,7 +186,7 @@ no threshold **by design** — execution authority stays in your application.
 | Exports and signed evidence | Export observation evidence and check issuance | An export is not proof of factual correctness. |
 | Public verification endpoints | Validate supported hashes, signatures and document digests without an API key | A missing digest or `valid: null` does not constitute verification. |
 | Independent Evidence verifier | Verify supported archives separately from the measurement API | Archive correlation with an observation is not itself attested. |
-| **Framework integrations** | Attach the measurement at the host's own hook — LangChain, LiteLLM, MLflow, OpenAI Agents SDK, OpenTelemetry, Langfuse | Each covers the model call its host reports, states its own bounds in `LIMITATIONS.md`, and carries an evidence level computed from a committed proof. |
+| **Framework integrations** | Attach measurement at the host's own hook according to the generated catalogue | Each covers the model call its host reports, states its own bounds in `LIMITATIONS.md`, and carries an evidence level computed from a committed proof. |
 | Control Tower / Station / MCP | Customer-facing UI, campaigns, and agent integration | Refer to each surface's published documentation for scope. |
 
 **Source of truth:** the published API contracts, SDK release documentation, and reproducible verification results. The API's measurement version and the SDK's package version are separate.
@@ -299,11 +274,15 @@ Three priority use cases:
 - **SLA 🔴 not sellable.** No thresholds, no alerting, no drift measure. The raw material exists;
   the product does not.
 - **EU AI Act 🟡 prepare, never promise.** Provenance, signed contracts and retrievable observations
-  are genuine inputs. There is no pack and no article-level coverage claim.
+  are genuine inputs. The EU AI Act pack is designed to structure these inputs; public release and final qualification remain separate. No compliance verdict.
 
 Planned and **not** to be presented as available: signal qualification, Cohere tests, EU AI Act pack.
 
 ---
+
+### Evidence Packs — target documentary outcome
+
+The first pack addresses EU AI Act documentation; ISO and due diligence are planned extensions. The target workflow assembles observations, provenance, available evidence and coverage limitations into a readable report and machine-readable bundle. Independent verification applies to supported artifacts. Downloadable reports and archives will be advertised as available only after public qualification. No compliance verdict or certification.
 
 ## 7. Demonstration reference journey
 
