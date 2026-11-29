@@ -3,25 +3,21 @@
 [![English](https://img.shields.io/badge/EN-English-2563eb?style=flat-square)](README.md) · [![Français](https://img.shields.io/badge/FR-Fran%C3%A7ais-2563eb?style=flat-square)](README.fr.md)
 
 # NeoMundi
-### Know what your AI does. Prove what happened.
+### Verifiable evidence of AI behavior.
 
-**Less guesswork. More evidence.**
+**Connect once. Measure continuously. Generate evidence on demand.**
 
-**Measure AI behavior at runtime. Monitor it continuously across interactions. Inform operational decisions with verifiable evidence.**
+NeoMundi combines runtime measurement, traceability and provenance to document AI systems without replacing your existing infrastructure.
 
-Runtime measurement supports instrumented interactions, with post-call REST measurement and a generation proxy via SSE. Operational policies and enforcement remain with the integrating application.
+**Evidence Packs** — EU AI Act, ISO and due diligence: one infrastructure to support audits, oversight and compliance work.
 
-**A customer challenges an AI response. Can you reconstruct what happened and provide evidence they can check?**
-NeoMundi turns instrumented AI interactions into **auditable observations**, measurable behavioural signals with provenance, and independently verifiable technical evidence.
-Supported public verification checks require no NeoMundi account.
-
-*One measurement primitive. Multiple applications. Multiple infrastructures.*
+*One measurement infrastructure. Multiple applications. Multiple AI environments.*
 
 **INSTALL → TRACE → MEASURE → VERIFY → ACT**
 
 [![PyPI version](https://img.shields.io/pypi/v/neomundi?style=flat-square&label=pip%20install%20neomundi)](https://pypi.org/project/neomundi/)
 [![Measurement API](https://img.shields.io/badge/API-REST%20%2B%20SSE-2563eb?style=flat-square)](https://github.com/neomundi-io/neomundi-runtime-measurement)
-[![Integrations](https://img.shields.io/badge/Integrations-7%20frameworks-7c3aed?style=flat-square)](https://github.com/neomundi-io/neomundi-integrations)
+[![Integrations](https://img.shields.io/badge/Integrations-Catalogue-7c3aed?style=flat-square)](https://github.com/neomundi-io/neomundi-integrations)
 [![Evidence](https://img.shields.io/badge/Evidence-independent%20verifier-D4A545?style=flat-square)](https://github.com/neomundi-io/neomundi-evidence-gateway)
 [![Station](https://img.shields.io/badge/Station-campaigns-0f766e?style=flat-square)](https://github.com/neomundi-io/neomundi-station-public)
 [![Use cases](https://img.shields.io/badge/Use_cases-Explore-64748b?style=flat-square)](https://github.com/neomundi-io/neomundi-use-cases)
@@ -34,6 +30,12 @@ Supported public verification checks require no NeoMundi account.
 </div>
 
 ---
+
+## Evidence Packs
+
+The first pack, **EU AI Act**, is designed to assemble runtime observations, provenance and available evidence into a structured dossier with explicit scope, mappings to a versioned reference framework and documentary limitations. A downloadable example is planned.
+
+ISO and due diligence packs are the next extensions. An Evidence Pack supports audit and compliance work; it is neither a certification nor a declaration of conformity.
 
 ## The problem
 
@@ -111,7 +113,7 @@ curl https://api.neomundi.io/v1/contracts/govern-rest-1.0.json
 
 ## Already using LangChain, LiteLLM, MLflow, OpenTelemetry, Langfuse, the OpenAI Agents SDK or the Microsoft Agent Framework?
 
-**Integrate with your existing AI stack.** One measurement API. Seven integrations. Verifiable evidence.
+**Integrate with your existing AI stack.** One measurement API. Published integrations. Verifiable evidence.
 
 You do not write a measurement call per call site. You attach the measurement where your stack
 already has a hook — a callback, a callback handler, a span processor, a trace processor — and the
@@ -147,7 +149,7 @@ Otherwise the pull request does not land.
 | **Python SDK** | Transports and exposes measurements. Embeds no threshold and derives no verdict — interpretation stays in your application. | [SDK](https://github.com/neomundi-io/neomundi-python-sdk) · [PyPI](https://pypi.org/project/neomundi/) |
 | **Measurement API** | Measures, persists, exports and signs. REST post-call and SSE generation proxy. | [Runtime Measurement](https://github.com/neomundi-io/neomundi-runtime-measurement) · [Quickstart](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md) |
 | **RGC interoperability contract** | Published JSON interface for transporting signed, versioned runtime measurements to independent consumers. The consumer verifies and applies its own policy; the contract does not grant execution authority. | [RGC contract · schema, examples and verification](https://github.com/neomundi-io/neomundi-measurement-interoperability) |
-| **Integrations** | Attach the measurement where your framework already has a hook. Seven published packages, each with a *computed* evidence level and its own named refusals. | [Integration library](https://github.com/neomundi-io/neomundi-integrations) · [Catalogue](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG.md) |
+| **Integrations** | Attach the measurement where your framework already has a hook. Published packages, each with a *computed* evidence level and its own named refusals. | [Integration library](https://github.com/neomundi-io/neomundi-integrations) · [Catalogue](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG.md) |
 | **MCP** | Access measurement from AI assistants and agent tooling, with response-contract validation. | [Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) |
 | **Evidence** | Independent verification: archive integrity, artefact links, Ed25519 attestations. Reports what is demonstrated **and what is untested**. | [Evidence gateway](https://github.com/neomundi-io/neomundi-evidence-gateway) · [Verifier guide](https://github.com/neomundi-io/neomundi-evidence-gateway/blob/main/verifier/README.md) |
 | **Station** | Controlled campaigns: run, retain, capture context and provenance, export auditable records. | [Station](https://github.com/neomundi-io/neomundi-station-public) · [Pilot guide](https://github.com/neomundi-io/neomundi-station-public/blob/main/START_HERE.md) |
@@ -164,7 +166,7 @@ and the audit it is built on, claim by claim:
 |---|---|---|
 | **AUDIT** — reconstitute, examine, prove | **Available today** | A retrievable observation, per-signal provenance, PDF / JSON / CSV export, and two public verification routes that need no key |
 | **SLA** — monitor, qualify deviations | **Roadmap** | The raw material exists; there is no threshold engine, no alerting and no drift measure. Not a product today. |
-| **EU AI Act** — feed a conformity file | **Roadmap** | Provenance, signed contracts and retrievable observations are genuine technical inputs. There is no pack and no article-level coverage claim. |
+| **EU AI Act** — document technical evidence | **Pack in preparation** | Observations, provenance and signed contracts; structured dossier without a compliance verdict. |
 
 Signal qualification and extended evaluator testing are development directions, not features.
 Measurements support human oversight and technical decisions; they are not certification of truth
