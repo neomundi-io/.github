@@ -18,7 +18,13 @@ Les diagrammes représentent les **flux fonctionnels**, pas la topologie des ser
 
 ## 1. Promesse produit
 
-**Connecter votre application d'IA. Tracer chaque interaction. Mesurer son comportement. Vérifier les preuves.**
+**Connectez votre infrastructure IA existante.**  
+**Mesurez le comportement des IA en continu.**  
+**Générez des preuves vérifiables à la demande.**
+
+**Une couche de mesure. De multiples cas d’usage. De multiples infrastructures.**
+
+Expérience cible : les capacités disponibles sont détaillées ci-dessous.
 
 **La mesure en exécution fournit un socle pour la surveillance et l'aide au pilotage par les systèmes intégrateurs.**
 
@@ -28,7 +34,7 @@ Voici ce que cette promesse signifie — et ne signifie pas — aujourd'hui :
 
 | Promesse | Ce qui la rend possible | Ce qu'elle ne signifie pas |
 |---|---|---|
-| *Connecter votre application d'IA* | `pip install neomundi` ; une dépendance d'exécution ; adresse du service explicite. **Six connecteurs de framework sont publiés sur PyPI** 🟢 — LangChain, LiteLLM, MLflow, SDK OpenAI Agents, OpenTelemetry, Langfuse, chacun avec un niveau de preuve *calculé* | Aucun connecteur hors de ces six ; ni les appels d'outils ni les étapes d'agent ne sont mesurés en tant que tels — ce qui est mesuré est l'appel au modèle que chaque hôte rapporte |
+| *Connecter votre infrastructure IA existante* | SDK Python et [catalogue d'intégrations](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG_FR.md) | Pas de compatibilité universelle ; périmètre et niveau de preuve propres à chaque hôte |
 | *Tracer chaque interaction* | **Vous** instrumentez votre appel ; le SDK mesure la latence observable, transmet votre identifiant de corrélation et indique si le serveur a accusé réception **et enregistré** l'observation | Pas de route de traçage seule : une trace correspond à une observation mesurée et comptabilisée |
 | *Mesurer son comportement* | Cinq signaux, chacun accompagné de sa provenance et d'un état `measured` / `not_measured` | Pas de seuil, de verdict de sûreté ni de label « safe » : l'interprétation relève de votre application |
 | *Vérifier les preuves* | La plateforme recalcule une empreinte canonique et vérifie une signature Ed25519 via des routes **sans clé API** | 🔴 Cela ne prouve **pas** que la réponse de l'IA était vraie |
@@ -39,8 +45,8 @@ Voici ce que cette promesse signifie — et ne signifie pas — aujourd'hui :
 flowchart TB
   BASE["SOCLE — interfaces publiées, contrats, observations, preuves vérifiables"]
   L2["NIVEAU 2 — les cinq étapes<br/>INSTALL 🟢 · TRACE 🟡 · MEASURE 🟢 · VERIFY 🟢 · ACT 🟡"]
-  L3["NIVEAU 3 — bénéfices métier<br/>AUDIT 🟢 commercialisable · SLA 🔴 non disponible · EU AI Act 🟡 éléments préparatoires uniquement"]
-  TOP["PROMESSE — Connecter. Tracer. Mesurer. Vérifier."]
+  L3["NIVEAU 3 — bénéfices métier<br/>AUDIT 🟢 commercialisable · SLA 🔴 non disponible · EU AI Act 🟡 dossier en préparation"]
+  TOP["PROMESSE — Connecter. Mesurer. Générer des preuves."]
   BASE --> L2 --> L3 --> TOP
   TOP -. "chaque promesse repose sur une capacité observable" .-> BASE
   classDef foundation fill:#0f766e,color:#ffffff,stroke:#115e59,stroke-width:2px
@@ -78,7 +84,7 @@ flowchart LR
   end
   subgraph EV["Evidence — programmes distincts"]
     E1["passerelle : vérifier | attester"]
-    E2["neomundi-evidence-verify 0.1.0"]
+    E2["neomundi-evidence-verify"]
   end
   A1 --> A2 -->|INSTALL/TRACE| R1
   A2 -->|MEASURE| R2
@@ -103,45 +109,11 @@ flowchart LR
 
 `pip install --upgrade neomundi` (vérifier la version actuellement publiée). `httpx` est la seule dépendance d'exécution. Le paramètre `base_url` est obligatoire : aucune adresse n'est présumée. Le format de la clé est contrôlé localement afin qu'une clé invalide ne consomme pas de quota. Le SDK est typé (`py.typed`) et sa documentation existe en français et en anglais.
 
-### Connecteurs de framework 🟢 pour six hôtes, 🔴 au-delà
-Six intégrations sont publiées, toutes dans
-[`neomundi-io/neomundi-integrations`](https://github.com/neomundi-io/neomundi-integrations).
-Chacune attache la mesure là où l'hôte possède déjà un point d'accroche — un gestionnaire de
-rappels, un rappel de succès, un processeur de spans, un processeur de traces — de sorte
-qu'une application est instrumentée sans écrire un appel de mesure par site.
+### Connecteurs de framework — disponibilité et qualification par hôte
 
-| Hôte | Paquet | Point d'accroche | Preuve |
-|---|---|---|---|
-| LangChain | `langchain-neomundi` | `BaseCallbackHandler` | **E2** |
-| LiteLLM | `litellm-neomundi` | rappel de succès de la passerelle | **E2** |
-| MLflow | `mlflow-neomundi` | appel de modèle tracé | **E2** |
-| SDK OpenAI Agents | `openai-agents-neomundi` | processeur de traces | **E2** |
-| OpenTelemetry | `otel-neomundi` | processeur de spans | **E2** |
-| Langfuse | `langfuse-neomundi` | scores écrits sur la trace | **E2** |
+La [bibliothèque d'intégrations](https://github.com/neomundi-io/neomundi-integrations) maintient le catalogue généré, les sources d'installation, les niveaux de preuve et les limites propres à chaque hôte. Consultez le [catalogue actuel](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG_FR.md) plutôt qu'un inventaire figé ici.
 
-**Source d'installation, conformément à la règle 8 du [§8](#8-règles-de-discours-et-de-documentation) :**
-les six sont sur **PyPI**, chacune vérifiée en installant la version déclarée depuis
-l'index dans un environnement virtuel vierge. Aucune n'exige une installation depuis GitHub.
-
-🟢 **Le niveau de preuve est calculé, pas déclaré.** Une intégration qui annonce **E2** porte
-sous `evidence/` un fichier de preuve que la CI ouvre et lit ; ses chiffres doivent concorder
-avec la revendication, sinon la PR ne passe pas. **E2** signifie des appels réels exécutés
-contre la production et relus comme persistés — pas une suite de tests au vert.
-
-🔴 **Ce que cela ne signifie pas.** Cela couvre ces six hôtes et aucun autre. Chacun mesure
-l'**appel au modèle** que son hôte rapporte ; les appels d'outils et les étapes d'agent ne
-sont pas mesurés en tant que tels. Chaque intégration énonce ses propres limites dans son
-`LIMITATIONS.md`, et ces limites font partie de la revendication, non d'une réserve ajoutée
-après coup.
-
-Trois refus sont hérités du SDK et appliqués dans chacune : aucun compte de jetons n'est
-jamais inventé, donc un fournisseur qui n'en publie pas ne produit aucune observation plutôt
-qu'un zéro ; aucune exception n'atteint l'application hôte ; et chaque exécution rend une
-issue explicite, donc rien n'est mesuré en silence et rien n'échoue en silence.
-
-Une feuille de route d'hôtes **candidats** — dénominations, surfaces Python et points de
-traçage vérifiés, sans aucun engagement attaché — est publiée dans l'index de la
-bibliothèque. Les intégrations sont construites et qualifiées une par une.
+Les intégrations attachent la mesure aux points d'accroche existants. Le niveau de preuve est calculé à partir des preuves versionnées ; publication sur PyPI et qualification sont deux axes distincts. Les limites de chaque intégration font partie de sa revendication. Ne pas assimiler un appel de modèle mesuré à une mesure de toutes les étapes d'un agent.
 
 ### TRACE 🟡
 
@@ -175,7 +147,7 @@ Trois questions distinctes :
 
 Disponible aujourd'hui : export par observation (PDF / JSON / CSV), `audit_trail_id` déterministe et vérifiable publiquement, contrats RGC signés (`TIER_03`), rapports mensuels, historiques d'audit du compte, exports structurés en masse, flux d'événements et fil d'activité.
 
-🔴 Non disponibles : seuils, alertes, moteur de SLA, détection de dérive, dossier EU AI Act prêt à l'emploi. **Par conception, le SDK n'embarque aucun seuil** : l'autorité d'exécution reste dans votre application.
+🔴 Non disponibles : seuils, alertes, moteur de SLA, détection de dérive. Le pack EU AI Act relève d'une qualification distincte avant mise à disposition publique. **Par conception, le SDK n'embarque aucun seuil** : l'autorité d'exécution reste dans votre application.
 
 ---
 
@@ -190,7 +162,7 @@ Disponible aujourd'hui : export par observation (PDF / JSON / CSV), `audit_trail
 | Exports et preuves signées | Exporter les preuves d'une observation et vérifier leur émission | Un export ne démontre pas l'exactitude factuelle |
 | Routes publiques de vérification | Vérifier les empreintes, signatures et condensats documentaires pris en charge, sans clé API | Une empreinte absente ou `valid: null` ne constitue pas une vérification |
 | Vérificateur Evidence indépendant | Vérifier les archives prises en charge, séparément de l'API de mesure | La corrélation entre archive et observation n'est pas, en soi, attestée |
-| **Connecteurs de framework** | Attacher la mesure au point d'accroche de l'hôte — LangChain, LiteLLM, MLflow, SDK OpenAI Agents, OpenTelemetry, Langfuse | Chacun couvre l'appel au modèle que son hôte rapporte, énonce ses propres limites dans son `LIMITATIONS.md`, et porte un niveau de preuve calculé depuis une preuve versionnée. |
+| **Connecteurs de framework** | Attacher la mesure au point d'accroche de l'hôte selon le catalogue généré | Chacun couvre l'appel au modèle que son hôte rapporte, énonce ses propres limites dans son `LIMITATIONS.md`, et porte un niveau de preuve calculé depuis une preuve versionnée. |
 | Control Tower / Station / MCP | Interface client, campagnes et intégration avec les agents | Se reporter à la documentation publique de chaque composant |
 
 **Sources de vérité :** contrats API publiés, documentation des versions du SDK et résultats de vérification reproductibles. La version de mesure de l'API et la version du package SDK sont deux notions distinctes.
@@ -271,11 +243,15 @@ Trois cas d'usage prioritaires :
 
 - **AUDIT 🟢 commercialisable aujourd'hui.** Observations récupérables, provenance par signal, exports et deux routes publiques de vérification sans clé. Limites : pas de chronologie rejouable ni d'écran de détail par observation à ce stade.
 - **SLA 🔴 non commercialisable.** Pas de seuils, d'alertes ni de mesure de dérive. Les données de base existent ; pas le produit de surveillance.
-- **EU AI Act 🟡 préparation, sans promesse de conformité.** Provenance, contrats signés et observations récupérables constituent des éléments techniques utiles. Aucun dossier prêt à l'emploi ni couverture réglementaire article par article.
+- **EU AI Act 🟡 préparation, sans promesse de conformité.** Provenance, contrats signés et observations récupérables constituent des éléments techniques utiles. Le pack EU AI Act vise à structurer ces éléments ; sa publication et sa qualification finale restent distinctes. Aucun verdict de conformité.
 
 À ne pas présenter comme disponibles : qualification des signaux, tests Cohere et dossier EU AI Act.
 
 ---
+
+### Evidence Packs — résultat documentaire cible
+
+Le premier pack concerne la documentation EU AI Act ; ISO et due diligence sont des extensions prévues. Le parcours cible assemble les observations, leur provenance, les preuves disponibles et les limites de couverture dans un rapport lisible et un dossier exploitable par machine. La vérification indépendante porte sur les artefacts pris en charge. Le rapport et l'archive téléchargeables ne seront annoncés comme disponibles qu'après qualification publique. Aucun verdict ni certification de conformité.
 
 ## 7. Parcours de démonstration de référence
 
