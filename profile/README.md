@@ -27,6 +27,8 @@ NeoMundi combines runtime measurement, traceability and provenance to document A
 [![Station](https://img.shields.io/badge/Station-campaigns-0f766e?style=flat-square)](https://github.com/neomundi-io/neomundi-station-public)
 [![Use cases](https://img.shields.io/badge/Use_cases-Explore-64748b?style=flat-square)](https://github.com/neomundi-io/neomundi-use-cases)
 
+**[→ Explore the public hub](https://neomundi-io.github.io/neomundi-evidence-gateway/)** — topologies, capability matrix, regulatory coverage, Evidence Packs, verification and connectors.
+
 **[See the EU AI Act Evidence Pack](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/)** · **[Download & verify it](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/#verify)** · **[Independent verifier](https://github.com/neomundi-io/neomundi-evidence-gateway/tree/main/verifier)**
 
 **[Try a live demo](https://neomundi.io/demo/)** · **[Quick start](#quick-start)** · **[Explore use cases](https://github.com/neomundi-io/neomundi-use-cases)** · **[Create an account](https://controltower.neomundi.io/welcome)**
