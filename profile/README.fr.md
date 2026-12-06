@@ -27,6 +27,8 @@ NeoMundi associe mesure en exécution, traçabilité et provenance pour document
 [![Station](https://img.shields.io/badge/Station-campagnes-0f766e?style=flat-square)](https://github.com/neomundi-io/neomundi-station-public)
 [![Cas d'usage](https://img.shields.io/badge/Cas_d'usage-Explorer-64748b?style=flat-square)](https://github.com/neomundi-io/neomundi-use-cases)
 
+**[→ Portail documentaire et technique de NeoMundi](https://neomundi-io.github.io/neomundi-evidence-gateway/)** — destiné principalement aux DSI, CTO, architectes et équipes techniques souhaitant explorer l'infrastructure, les capacités, les configurations qualifiées, la couverture réglementaire et les modalités d'intégration de NeoMundi.
+
 **[Voir l'Evidence Pack EU AI Act](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/)** · **[Le télécharger et le vérifier](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/#verify)** · **[Vérificateur indépendant](https://github.com/neomundi-io/neomundi-evidence-gateway/tree/main/verifier)**
 
 **[Voir une démo](https://neomundi.io/fr/demo/)** · **[Démarrage rapide](#démarrage-rapide)** · **[Explorer les cas d'usage](https://github.com/neomundi-io/neomundi-use-cases)** · **[Créer un compte](https://controltower.neomundi.io/welcome)**
@@ -37,6 +39,16 @@ NeoMundi associe mesure en exécution, traçabilité et provenance pour document
 </div>
 
 ---
+
+## Par où commencer, selon votre rôle
+
+| Qui | Ce dont vous avez besoin | Où |
+|---|---|---|
+| Dirigeants et décideurs | Comprendre la valeur apportée | [Bénéfices métier](#bénéfices-métier) |
+| DPO et responsables conformité | Comprendre la contribution réglementaire | [Evidence Pack EU AI Act](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/) |
+| DSI, CTO et architectes | Évaluer l'infrastructure | [Portail documentaire et technique de NeoMundi](https://neomundi-io.github.io/neomundi-evidence-gateway/) |
+| Développeurs et intégrateurs | Connecter leurs systèmes | [Bibliothèque d'intégrations](https://github.com/neomundi-io/neomundi-integrations) |
+| Auditeurs et chercheurs | Examiner et reproduire les preuves | [Vérificateur indépendant](https://github.com/neomundi-io/neomundi-evidence-gateway/tree/main/verifier) |
 
 ## Evidence Packs
 
