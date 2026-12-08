@@ -22,6 +22,7 @@ NeoMundi associe mesure en exécution, traçabilité et provenance pour document
 [![Evidence Pack EU AI Act](https://img.shields.io/badge/EU_AI_Act-d%C3%A9monstration_Evidence_Pack-D4A545?style=flat-square)](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/)
 [![Version PyPI](https://img.shields.io/pypi/v/neomundi?style=flat-square&label=pip%20install%20neomundi)](https://pypi.org/project/neomundi/)
 [![API de mesure](https://img.shields.io/badge/API-REST%20%2B%20SSE-2563eb?style=flat-square)](https://github.com/neomundi-io/neomundi-runtime-measurement)
+[![Compatibilités qualifiées](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/neomundi-io/neomundi-integrations/main/badges/qualified-compatibilities.json&style=flat-square)](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG_FR.md)
 [![Intégrations](https://img.shields.io/badge/Int%C3%A9grations-Catalogue-7c3aed?style=flat-square)](https://github.com/neomundi-io/neomundi-integrations)
 [![Evidence](https://img.shields.io/badge/Evidence-v%C3%A9rificateur%20ind%C3%A9pendant-D4A545?style=flat-square)](https://github.com/neomundi-io/neomundi-evidence-gateway)
 [![Station](https://img.shields.io/badge/Station-campagnes-0f766e?style=flat-square)](https://github.com/neomundi-io/neomundi-station-public)
@@ -146,7 +147,7 @@ curl https://api.neomundi.io/v1/contracts/govern-rest-1.0.json
 [Limites connues](https://github.com/neomundi-io/neomundi-python-sdk/blob/main/KNOWN_LIMITATIONS_FR.md)
 
 
-## Vous utilisez déjà LangChain, LiteLLM, MLflow, OpenTelemetry, Langfuse, Google ADK, le SDK OpenAI Agents ou le Microsoft Agent Framework ?
+## Vous utilisez déjà LangChain, LiteLLM, MLflow, OpenTelemetry, Langfuse, Google ADK, n8n, le SDK OpenAI Agents ou le Microsoft Agent Framework ?
 
 **Intégrez NeoMundi à votre pile d'IA existante.** Une API de mesure. Des intégrations publiées. Des preuves vérifiables.
 
@@ -165,14 +166,35 @@ n'a jamais publié est déclaré absent, pas mis à zéro.
 | **SDK OpenAI Agents** | [`openai-agents-neomundi`](https://pypi.org/project/openai-agents-neomundi/) | **E2** |
 | **OpenTelemetry** | [`otel-neomundi`](https://pypi.org/project/otel-neomundi/) | **E2** |
 | **Langfuse** | [`langfuse-neomundi`](https://pypi.org/project/langfuse-neomundi/) | **E2** |
+| **Google ADK** | [`adk-neomundi`](https://pypi.org/project/adk-neomundi/) | **E2** |
+| **n8n** | [`n8n-nodes-neomundi`, construit depuis les sources](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/n8n) | **E2** |
 
 ```sh
 pip install langchain-neomundi
 ```
 
 Le tableau liste les hôtes dont l'intégration porte le niveau de preuve **E2**. La bibliothèque
-publie aussi des intégrations en **E1** ; le catalogue généré, ci-dessous, tient la liste complète
-et chaque niveau — c'est la seule surface qui tienne un décompte.
+publie aussi une intégration en **E1** (CrewAI) ; le catalogue généré, ci-dessous, tient la liste
+complète et chaque niveau — c'est la seule surface qui tienne un décompte.
+
+### Également compatibles, via un connecteur existant — pas un paquet séparé
+
+🔴 **Quatre outils de plus, chacun réutilisant un connecteur ci-dessus plutôt que de livrer son
+propre paquet.** Une compatibilité obtenue par réutilisation reçoit la même visibilité qu'un
+connecteur dédié, et n'est jamais présentée comme un paquet indépendant quand elle ne l'est pas —
+voir l'entrée de chacune dans le
+[catalogue généré](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG_FR.md)
+pour sa preuve complète et ses limites. Aucun logo : les conditions d'usage de marque de ces quatre
+plateformes commerciales n'ont pas été vérifiées — le nom seul, jusqu'à ce que ce soit tranché.
+
+| Outil | Réutilise | Preuve | Statut |
+|---|---|---|---|
+| **Credo AI** | OpenTelemetry (`otel-neomundi`) | **E1** | qualifiée |
+| **Fiddler** | OpenTelemetry (`otel-neomundi`) | **E1** | qualifiée |
+| **OVHcloud AI Endpoints** | LiteLLM (`litellm-neomundi`) | **E1** | qualifiée |
+| **ValidMind** | OpenTelemetry (`otel-neomundi`) | **E1** | qualifiée |
+
+**[→ L'entrée complète de chacune, avec son bénéfice, ses limites et une démonstration reproductible](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG_FR.md)**
 
 **Le niveau de preuve est calculé, pas déclaré.** Une intégration qui annonce **E2** porte sous
 `evidence/` une preuve que la CI sait ouvrir et lire, et dont les chiffres doivent concorder avec
