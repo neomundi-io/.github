@@ -22,6 +22,7 @@ NeoMundi combines runtime measurement, traceability and provenance to document A
 [![EU AI Act Evidence Pack](https://img.shields.io/badge/EU_AI_Act-Evidence_Pack_demonstration-D4A545?style=flat-square)](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/)
 [![PyPI version](https://img.shields.io/pypi/v/neomundi?style=flat-square&label=pip%20install%20neomundi)](https://pypi.org/project/neomundi/)
 [![Measurement API](https://img.shields.io/badge/API-REST%20%2B%20SSE-2563eb?style=flat-square)](https://github.com/neomundi-io/neomundi-runtime-measurement)
+[![Qualified compatibilities](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/neomundi-io/neomundi-integrations/main/badges/qualified-compatibilities.json&style=flat-square)](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG.md)
 [![Integrations](https://img.shields.io/badge/Integrations-Catalogue-7c3aed?style=flat-square)](https://github.com/neomundi-io/neomundi-integrations)
 [![Evidence](https://img.shields.io/badge/Evidence-independent%20verifier-D4A545?style=flat-square)](https://github.com/neomundi-io/neomundi-evidence-gateway)
 [![Station](https://img.shields.io/badge/Station-campaigns-0f766e?style=flat-square)](https://github.com/neomundi-io/neomundi-station-public)
@@ -146,7 +147,7 @@ curl https://api.neomundi.io/v1/contracts/govern-rest-1.0.json
 [Known limitations](https://github.com/neomundi-io/neomundi-python-sdk/blob/main/KNOWN_LIMITATIONS.md)
 
 
-## Already using LangChain, LiteLLM, MLflow, OpenTelemetry, Langfuse, Google ADK, the OpenAI Agents SDK or the Microsoft Agent Framework?
+## Already using LangChain, LiteLLM, MLflow, OpenTelemetry, Langfuse, Google ADK, n8n, the OpenAI Agents SDK or the Microsoft Agent Framework?
 
 **Integrate with your existing AI stack.** One measurement API. Published integrations. Verifiable evidence.
 
@@ -164,14 +165,34 @@ invented to fill a gap: a count the provider never published is reported as abse
 | **OpenAI Agents SDK** | [`openai-agents-neomundi`](https://pypi.org/project/openai-agents-neomundi/) | **E2** |
 | **OpenTelemetry** | [`otel-neomundi`](https://pypi.org/project/otel-neomundi/) | **E2** |
 | **Langfuse** | [`langfuse-neomundi`](https://pypi.org/project/langfuse-neomundi/) | **E2** |
+| **Google ADK** | [`adk-neomundi`](https://pypi.org/project/adk-neomundi/) | **E2** |
+| **n8n** | [`n8n-nodes-neomundi`, built from source](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/n8n) | **E2** |
 
 ```sh
 pip install langchain-neomundi
 ```
 
 The table lists the hosts whose integration carries evidence level **E2**. The library also
-publishes integrations at **E1**; the generated catalogue below holds the full list and every level,
-and it is the only surface that keeps a count.
+publishes integrations at **E1** (CrewAI); the generated catalogue below holds the full list and
+every level, and it is the only surface that keeps a count.
+
+### Also compatible, via an existing connector — not a separate package
+
+🔴 **Four more tools, each reusing one of the connectors above rather than shipping its own
+package.** A compatibility obtained by reuse gets the same visibility as a dedicated connector, and
+is never presented as an independent package when it is not one — see each entry's own row in the
+[generated catalogue](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG.md)
+for its full evidence and limits. No logo: brand usage terms for these four commercial platforms
+have not been verified — name only, until that is settled.
+
+| Tool | Reuses | Evidence | Status |
+|---|---|---|---|
+| **Credo AI** | OpenTelemetry (`otel-neomundi`) | **E1** | qualified |
+| **Fiddler** | OpenTelemetry (`otel-neomundi`) | **E1** | qualified |
+| **OVHcloud AI Endpoints** | LiteLLM (`litellm-neomundi`) | **E1** | qualified |
+| **ValidMind** | OpenTelemetry (`otel-neomundi`) | **E1** | qualified |
+
+**[→ Full entry for each, with its benefit, its limits and a runnable demo](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG.md)**
 
 **The evidence level is computed, not claimed.** An integration that advertises **E2** carries a
 proof under `evidence/` that CI opens and reads, and whose numbers must agree with what it asserts.
