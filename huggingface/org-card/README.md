@@ -31,11 +31,13 @@ verifications and corpus status. Technical documentation lives on
 
 ## Integrate with your existing AI stack
 
-One measurement API. **Seven integrations**, each published on PyPI under Apache-2.0. You do not
-write a measurement call per call site.
+One measurement API. **Nine integrations** under Apache-2.0, eight of them published on PyPI. You
+do not write a measurement call per call site.
 
 | Your stack | Package | Maturity | Evidence |
 |---|---|---|---|
+| **CrewAI** | [`crewai-neomundi`](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/crewai) | experimental | **E1** |
+| **Google ADK** | [`adk-neomundi`](https://pypi.org/project/adk-neomundi/) | experimental | **E1** |
 | **LangChain** | [`langchain-neomundi`](https://pypi.org/project/langchain-neomundi/) | beta | **E2** |
 | **Langfuse** | [`langfuse-neomundi`](https://pypi.org/project/langfuse-neomundi/) | beta | **E2** |
 | **LiteLLM** | [`litellm-neomundi`](https://pypi.org/project/litellm-neomundi/) | beta | **E2** |
@@ -179,7 +181,7 @@ Source is public and inspectable on GitHub.
 | Repository | What it is | Licence |
 |---|---|---|
 | [neomundi-python-sdk](https://github.com/neomundi-io/neomundi-python-sdk) | Python client, REST and SSE · `neomundi` 2.2.0 | Apache-2.0 |
-| [neomundi-integrations](https://github.com/neomundi-io/neomundi-integrations) | Seven framework integrations, each with a computed evidence level | Apache-2.0 |
+| [neomundi-integrations](https://github.com/neomundi-io/neomundi-integrations) | Nine framework integrations, each with a computed evidence level | Apache-2.0 |
 | [neomundi-evidence-gateway](https://github.com/neomundi-io/neomundi-evidence-gateway) | Public verifier and gateway for execution evidence packages | Apache-2.0 |
 | [neomundi-ai-observatory](https://github.com/neomundi-io/neomundi-ai-observatory) | Open entry point for the AI Observatory | Apache-2.0 |
 | [neomundi-runtime-measurement](https://github.com/neomundi-io/neomundi-runtime-measurement) | Measurement signals, REST/SSE and interoperability contracts | not granted |
