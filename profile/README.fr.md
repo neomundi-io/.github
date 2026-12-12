@@ -3,40 +3,17 @@
 [![Français](https://img.shields.io/badge/FR-Fran%C3%A7ais-2563eb?style=flat-square)](README.fr.md) · [![English](https://img.shields.io/badge/EN-English-2563eb?style=flat-square)](README.md)
 
 # NeoMundi
-### Des preuves vérifiables du comportement de vos IA.
 
-**Connectez votre infrastructure IA existante.**  
-**Mesurez le comportement des IA en continu.**  
-**Générez des preuves vérifiables à la demande.**
+Mesurez le comportement de vos IA en production et générez des preuves vérifiables.
 
-NeoMundi associe mesure en exécution, traçabilité et provenance pour documenter vos systèmes d'IA sans remplacer votre infrastructure existante.
+**[Créer une clé API — 500 observations offertes](https://controltower.neomundi.io/welcome)**
 
-**Evidence Packs** — EU AI Act, ISO et due diligence : une même infrastructure pour soutenir vos audits, votre supervision et vos démarches de conformité.
+Créez un compte, validez votre e-mail et obtenez votre clé API en libre-service.
 
-**Une couche de mesure.**  
-**De multiples cas d’usage.**  
-**De multiples infrastructures.**
+**[Démarrer](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md)** · **[Intégrer](https://github.com/neomundi-io/neomundi-integrations/blob/main/README_FR.md)** · **[Vérifier](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/#verify)** · **[Voir les cas d’usage](https://github.com/neomundi-io/neomundi-use-cases/blob/main/README_FR.md)**
 
-**INSTALL → TRACE → MEASURE → VERIFY → ACT**
+[Démo interactive](https://neomundi.io/fr/demo/) · [Portail technique](https://neomundi-io.github.io/neomundi-evidence-gateway/) · [Architecture](https://github.com/neomundi-io/.github/blob/main/docs/PRODUCT_ARCHITECTURE.md) · [Tous les dépôts](https://github.com/orgs/neomundi-io/repositories) · [neomundi.io](https://neomundi.io/)
 
-[![Evidence Pack EU AI Act](https://img.shields.io/badge/EU_AI_Act-d%C3%A9monstration_Evidence_Pack-D4A545?style=flat-square)](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/)
-[![Version PyPI](https://img.shields.io/pypi/v/neomundi?style=flat-square&label=pip%20install%20neomundi)](https://pypi.org/project/neomundi/)
-[![API de mesure](https://img.shields.io/badge/API-REST%20%2B%20SSE-2563eb?style=flat-square)](https://github.com/neomundi-io/neomundi-runtime-measurement)
-[![Compatibilités qualifiées](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/neomundi-io/neomundi-integrations/main/badges/qualified-compatibilities.json&style=flat-square)](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG_FR.md)
-[![Intégrations](https://img.shields.io/badge/Int%C3%A9grations-Catalogue-7c3aed?style=flat-square)](https://github.com/neomundi-io/neomundi-integrations)
-[![Evidence](https://img.shields.io/badge/Evidence-v%C3%A9rificateur%20ind%C3%A9pendant-D4A545?style=flat-square)](https://github.com/neomundi-io/neomundi-evidence-gateway)
-[![Station](https://img.shields.io/badge/Station-campagnes-0f766e?style=flat-square)](https://github.com/neomundi-io/neomundi-station-public)
-[![Cas d'usage](https://img.shields.io/badge/Cas_d'usage-Explorer-64748b?style=flat-square)](https://github.com/neomundi-io/neomundi-use-cases)
-
-**[→ Portail documentaire et technique de NeoMundi](https://neomundi-io.github.io/neomundi-evidence-gateway/)** — destiné principalement aux DSI, CTO, architectes et équipes techniques souhaitant explorer l'infrastructure, les capacités, les configurations qualifiées, la couverture réglementaire et les modalités d'intégration de NeoMundi.
-
-**[Voir l'Evidence Pack EU AI Act](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/)** · **[Le télécharger et le vérifier](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/#verify)** · **[Vérificateur indépendant](https://github.com/neomundi-io/neomundi-evidence-gateway/tree/main/verifier)**
-
-**[Voir une démo](https://neomundi.io/fr/demo/)** · **[Démarrage rapide](#démarrage-rapide)** · **[Explorer les cas d'usage](https://github.com/neomundi-io/neomundi-use-cases)** · **[Créer un compte](https://controltower.neomundi.io/welcome)**
-
-[Architecture produit](https://github.com/neomundi-io/.github/blob/main/docs/PRODUCT_ARCHITECTURE.fr.md) · [Tous les composants](https://github.com/orgs/neomundi-io/repositories)
-
-**[neomundi.io](https://neomundi.io/)**
 </div>
 
 ---
@@ -236,7 +213,7 @@ décisions techniques ; elles ne certifient ni une vérité, ni une conformité 
 
 ## Par où commencer
 
-**1. [Installer le SDK](https://pypi.org/project/neomundi/)** → **2. [Explorer la documentation](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md)** → **3. [Lancer votre première mesure](https://controltower.neomundi.io/welcome)**
+**1. [Créer une clé API](https://controltower.neomundi.io/welcome)** → **2. [Installer le SDK](https://pypi.org/project/neomundi/)** → **3. [Lancer une première mesure](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md)**
 
 **Aller plus loin :** [Cas d'usage et pilotes](https://github.com/neomundi-io/neomundi-use-cases) ·
 [Qualification expérimentale](https://github.com/neomundi-io/neomundi-metrology-validation) ·

@@ -3,40 +3,17 @@
 [![English](https://img.shields.io/badge/EN-English-2563eb?style=flat-square)](README.md) · [![Français](https://img.shields.io/badge/FR-Fran%C3%A7ais-2563eb?style=flat-square)](README.fr.md)
 
 # NeoMundi
-### Verifiable evidence of AI behavior.
 
-**Connect your existing AI stack.**  
-**Measure AI behavior continuously.**  
-**Generate verifiable evidence on demand.**
+Measure AI behavior at runtime and generate verifiable evidence.
 
-NeoMundi combines runtime measurement, traceability and provenance to document AI systems without replacing your existing infrastructure.
+**[Get an API key — 500 free observations](https://controltower.neomundi.io/welcome)**
 
-**Evidence Packs** — EU AI Act, ISO and due diligence: one infrastructure to support audits, oversight and compliance work.
+Create an account, verify your email and get your API key in self-service.
 
-**One measurement layer.**  
-**Multiple use cases.**  
-**Multiple infrastructures.**
+**[Get started](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md)** · **[Integrate](https://github.com/neomundi-io/neomundi-integrations)** · **[Verify](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/#verify)** · **[Explore use cases](https://github.com/neomundi-io/neomundi-use-cases)**
 
-**INSTALL → TRACE → MEASURE → VERIFY → ACT**
+[Interactive demo](https://neomundi.io/demo/) · [Technical portal](https://neomundi-io.github.io/neomundi-evidence-gateway/) · [Product architecture](https://github.com/neomundi-io/.github/blob/main/docs/PRODUCT_ARCHITECTURE.md) · [All repositories](https://github.com/orgs/neomundi-io/repositories) · [neomundi.io](https://neomundi.io/)
 
-[![EU AI Act Evidence Pack](https://img.shields.io/badge/EU_AI_Act-Evidence_Pack_demonstration-D4A545?style=flat-square)](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/)
-[![PyPI version](https://img.shields.io/pypi/v/neomundi?style=flat-square&label=pip%20install%20neomundi)](https://pypi.org/project/neomundi/)
-[![Measurement API](https://img.shields.io/badge/API-REST%20%2B%20SSE-2563eb?style=flat-square)](https://github.com/neomundi-io/neomundi-runtime-measurement)
-[![Qualified compatibilities](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/neomundi-io/neomundi-integrations/main/badges/qualified-compatibilities.json&style=flat-square)](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG.md)
-[![Integrations](https://img.shields.io/badge/Integrations-Catalogue-7c3aed?style=flat-square)](https://github.com/neomundi-io/neomundi-integrations)
-[![Evidence](https://img.shields.io/badge/Evidence-independent%20verifier-D4A545?style=flat-square)](https://github.com/neomundi-io/neomundi-evidence-gateway)
-[![Station](https://img.shields.io/badge/Station-campaigns-0f766e?style=flat-square)](https://github.com/neomundi-io/neomundi-station-public)
-[![Use cases](https://img.shields.io/badge/Use_cases-Explore-64748b?style=flat-square)](https://github.com/neomundi-io/neomundi-use-cases)
-
-**[→ NeoMundi Technical and Documentation Portal](https://neomundi-io.github.io/neomundi-evidence-gateway/)** — intended primarily for CIOs, CTOs, architects and technical teams who want to explore NeoMundi's infrastructure, capabilities, qualified configurations, regulatory coverage and integration options.
-
-**[See the EU AI Act Evidence Pack](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/)** · **[Download & verify it](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/#verify)** · **[Independent verifier](https://github.com/neomundi-io/neomundi-evidence-gateway/tree/main/verifier)**
-
-**[Interactive product demo](https://neomundi.io/demo/)** · **[Quick start](#quick-start)** · **[Explore use cases](https://github.com/neomundi-io/neomundi-use-cases)** · **[Create an account](https://controltower.neomundi.io/welcome)**
-
-[Product architecture](https://github.com/neomundi-io/.github/blob/main/docs/PRODUCT_ARCHITECTURE.md) · [All components](https://github.com/orgs/neomundi-io/repositories)
-
-**[neomundi.io](https://neomundi.io/)**
 </div>
 
 ---
@@ -234,7 +211,7 @@ or legal compliance.
 
 ## Start here
 
-**1. [Install the SDK](https://pypi.org/project/neomundi/)** → **2. [Explore the documentation](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md)** → **3. [Run your first measurement](https://controltower.neomundi.io/welcome)**
+**1. [Get an API key](https://controltower.neomundi.io/welcome)** → **2. [Install the SDK](https://pypi.org/project/neomundi/)** → **3. [Run your first measurement](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md)**
 
 **Explore further:** [Use cases and pilots](https://github.com/neomundi-io/neomundi-use-cases) ·
 [Experimental qualification](https://github.com/neomundi-io/neomundi-metrology-validation) ·
