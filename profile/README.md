@@ -8,9 +8,9 @@ Measure AI behavior at runtime and generate verifiable evidence.
 
 [![Get an API key — 500 free observations](https://img.shields.io/static/v1?label=API&message=500%20free%20observations&color=1d4ed8&style=flat)](https://controltower.neomundi.io/welcome)
 
-[Get started](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md) · [Integrate](https://github.com/neomundi-io/neomundi-integrations) · [Verify](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/#verify) · [Use cases](https://github.com/neomundi-io/neomundi-use-cases)
+[Get started](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md) · [Integrate](https://github.com/neomundi-io/neomundi-integrations) · [Verify evidence](https://github.com/neomundi-io/neomundi-evidence-gateway) · [Use cases](https://github.com/neomundi-io/neomundi-use-cases)
 
-[Product demo](https://neomundi.io/demo/) · [Technical portal](https://neomundi-io.github.io/neomundi-evidence-gateway/) · [All repositories](https://github.com/orgs/neomundi-io/repositories)
+[Python SDK](https://github.com/neomundi-io/neomundi-python-sdk) · [Station](https://github.com/neomundi-io/neomundi-station-public) · [All repositories](https://github.com/orgs/neomundi-io/repositories)
 
 </div>
 
