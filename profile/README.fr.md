@@ -8,9 +8,9 @@ Mesurez le comportement de vos systèmes d’IA en production et générez des p
 
 [![Créer une clé API — 500 observations offertes](https://img.shields.io/static/v1?label=API&message=500%20observations%20offertes&color=1d4ed8&style=flat)](https://controltower.neomundi.io/welcome)
 
-[Démarrer](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md) · [Intégrer](https://github.com/neomundi-io/neomundi-integrations/blob/main/README_FR.md) · [Vérifier](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/#verify) · [Cas d’usage](https://github.com/neomundi-io/neomundi-use-cases/blob/main/README_FR.md)
+[Démarrer](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md) · [Intégrer](https://github.com/neomundi-io/neomundi-integrations/blob/main/README_FR.md) · [Vérifier les preuves](https://github.com/neomundi-io/neomundi-evidence-gateway/blob/main/README.fr.md) · [Cas d’usage](https://github.com/neomundi-io/neomundi-use-cases/blob/main/README_FR.md)
 
-[Démo du produit](https://neomundi.io/fr/demo/) · [Portail technique](https://neomundi-io.github.io/neomundi-evidence-gateway/) · [Tous les dépôts](https://github.com/orgs/neomundi-io/repositories)
+[SDK Python](https://github.com/neomundi-io/neomundi-python-sdk/blob/main/README_FR.md) · [Station](https://github.com/neomundi-io/neomundi-station-public/blob/main/README.fr.md) · [Tous les dépôts](https://github.com/orgs/neomundi-io/repositories)
 
 </div>
 
