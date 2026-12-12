@@ -31,20 +31,7 @@ verifications and corpus status. Technical documentation lives on
 
 ## Integrate with your existing AI stack
 
-One measurement API. **Nine integrations** under Apache-2.0, eight of them published on PyPI. You
-do not write a measurement call per call site.
-
-| Your stack | Package | Maturity | Evidence |
-|---|---|---|---|
-| **CrewAI** | [`crewai-neomundi`](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/crewai) | experimental | **E1** |
-| **Google ADK** | [`adk-neomundi`](https://pypi.org/project/adk-neomundi/) | experimental | **E1** |
-| **LangChain** | [`langchain-neomundi`](https://pypi.org/project/langchain-neomundi/) | beta | **E2** |
-| **Langfuse** | [`langfuse-neomundi`](https://pypi.org/project/langfuse-neomundi/) | beta | **E2** |
-| **LiteLLM** | [`litellm-neomundi`](https://pypi.org/project/litellm-neomundi/) | beta | **E2** |
-| **Microsoft Agent Framework** | [`agent-framework-neomundi`](https://pypi.org/project/agent-framework-neomundi/) | beta | **E2** |
-| **MLflow** | [`mlflow-neomundi`](https://pypi.org/project/mlflow-neomundi/) | beta | **E2** |
-| **OpenAI Agents SDK** | [`openai-agents-neomundi`](https://pypi.org/project/openai-agents-neomundi/) | beta | **E2** |
-| **OpenTelemetry** | [`otel-neomundi`](https://pypi.org/project/otel-neomundi/) | beta | **E2** |
+Use one measurement API with your existing stack. The [integration catalogue](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG.md) lists the current packages, supported hosts and evidence levels.
 
 ```sh
 pip install langchain-neomundi
@@ -55,8 +42,7 @@ under `evidence/` that CI opens and reads, and whose numbers must agree with wha
 otherwise the pull request does not land. The scale runs E0 (nothing probative) to E3
 (independently reproduced by a third party).
 
-🔴 **Every submitted observation is a billed measurement.** There is no trace-only route. Read the
-cost section of your integration before pointing it at a busy application.
+[Get a self-service API key with 500 free observations](https://controltower.neomundi.io/welcome). A submitted measurement uses one observation.
 
 [Integration library](https://github.com/neomundi-io/neomundi-integrations) ·
 [catalogue](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG.md) ·
@@ -181,7 +167,7 @@ Source is public and inspectable on GitHub.
 | Repository | What it is | Licence |
 |---|---|---|
 | [neomundi-python-sdk](https://github.com/neomundi-io/neomundi-python-sdk) | Python client, REST and SSE · `neomundi` 2.2.0 | Apache-2.0 |
-| [neomundi-integrations](https://github.com/neomundi-io/neomundi-integrations) | Nine framework integrations, each with a computed evidence level | Apache-2.0 |
+| [neomundi-integrations](https://github.com/neomundi-io/neomundi-integrations) | Current integration catalogue, with an evidence level for each host | Apache-2.0 |
 | [neomundi-evidence-gateway](https://github.com/neomundi-io/neomundi-evidence-gateway) | Public verifier and gateway for execution evidence packages | Apache-2.0 |
 | [neomundi-ai-observatory](https://github.com/neomundi-io/neomundi-ai-observatory) | Open entry point for the AI Observatory | Apache-2.0 |
 | [neomundi-runtime-measurement](https://github.com/neomundi-io/neomundi-runtime-measurement) | Measurement signals, REST/SSE and interoperability contracts | not granted |
