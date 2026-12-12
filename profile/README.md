@@ -6,13 +6,11 @@
 
 Measure AI behavior at runtime and generate verifiable evidence.
 
-**[Get an API key — 500 free observations](https://controltower.neomundi.io/welcome)**
+[![Get an API key — 500 free observations](https://img.shields.io/static/v1?label=API&message=500%20free%20observations&color=1d4ed8&style=flat)](https://controltower.neomundi.io/welcome)
 
-Create an account, verify your email and get your API key in self-service.
+[Get started](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md) · [Integrate](https://github.com/neomundi-io/neomundi-integrations) · [Verify](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/#verify) · [Use cases](https://github.com/neomundi-io/neomundi-use-cases)
 
-**[Get started](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md)** · **[Integrate](https://github.com/neomundi-io/neomundi-integrations)** · **[Verify](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/#verify)** · **[Explore use cases](https://github.com/neomundi-io/neomundi-use-cases)**
-
-[Interactive demo](https://neomundi.io/demo/) · [Technical portal](https://neomundi-io.github.io/neomundi-evidence-gateway/) · [Product architecture](https://github.com/neomundi-io/.github/blob/main/docs/PRODUCT_ARCHITECTURE.md) · [All repositories](https://github.com/orgs/neomundi-io/repositories) · [neomundi.io](https://neomundi.io/)
+[Product demo](https://neomundi.io/demo/) · [Technical portal](https://neomundi-io.github.io/neomundi-evidence-gateway/) · [All repositories](https://github.com/orgs/neomundi-io/repositories)
 
 </div>
 
