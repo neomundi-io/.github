@@ -6,13 +6,19 @@
 
 Measure AI behavior at runtime and generate verifiable evidence.
 
-[![Get an API key — 500 free observations](https://img.shields.io/static/v1?label=API&message=500%20free%20observations&color=1d4ed8&style=flat)](https://controltower.neomundi.io/welcome)
-
-[Get started](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md) · [Integrate](https://github.com/neomundi-io/neomundi-integrations) · [Verify evidence](https://github.com/neomundi-io/neomundi-evidence-gateway) · [Use cases](https://github.com/neomundi-io/neomundi-use-cases)
-
-[Python SDK](https://github.com/neomundi-io/neomundi-python-sdk) · [Station](https://github.com/neomundi-io/neomundi-station-public) · [All repositories](https://github.com/orgs/neomundi-io/repositories)
-
 </div>
+
+## Choose your starting point
+
+| I want to… | Start here |
+| --- | --- |
+| Measure from an assistant | [Try a measurement with MCP](https://github.com/neomundi-io/neomundi-measurement-mcp#try-your-first-measurement) |
+| Integrate measurement into my application | [First REST measurement](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md) · [Python SDK](https://github.com/neomundi-io/neomundi-python-sdk#measure) · [Framework integrations](https://github.com/neomundi-io/neomundi-integrations/blob/main/GETTING_STARTED.md) |
+| Explore a campaign or verify evidence | [Open Station](https://station.neomundi.org/) · [View an Evidence Pack you can verify without an account](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/) |
+
+[Use cases](https://github.com/neomundi-io/neomundi-use-cases) · [All repositories](https://github.com/orgs/neomundi-io/repositories)
+
+[![Get an API key — 500 free observations](https://img.shields.io/static/v1?label=API&message=500%20free%20observations&color=1d4ed8&style=flat)](https://controltower.neomundi.io/welcome)
 
 ---
 
