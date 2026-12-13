@@ -4,89 +4,24 @@
 
 # NeoMundi
 
-Measure AI behavior at runtime and generate verifiable evidence.
+**Trust your AI in production. Prove it to anyone.**
 
-</div>
-
-## Choose your starting point
-
-| I want to… | Start here |
-| --- | --- |
-| Measure from an assistant | [Try a measurement with MCP](https://github.com/neomundi-io/neomundi-measurement-mcp#try-your-first-measurement) |
-| Integrate measurement into my application | [First REST measurement](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md) · [Python SDK](https://github.com/neomundi-io/neomundi-python-sdk#measure) · [Framework integrations](https://github.com/neomundi-io/neomundi-integrations/blob/main/GETTING_STARTED.md) |
-| Explore a campaign or verify evidence | [Open Station](https://station.neomundi.org/) · [View an Evidence Pack you can verify without an account](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/) |
-
-[Use cases](https://github.com/neomundi-io/neomundi-use-cases) · [All repositories](https://github.com/orgs/neomundi-io/repositories)
+NeoMundi measures every AI interaction at runtime and turns it into signed evidence
+that your customers, auditors and regulators can verify themselves.
 
 [![Get an API key — 500 free observations](https://img.shields.io/static/v1?label=API&message=500%20free%20observations&color=1d4ed8&style=flat)](https://controltower.neomundi.io/welcome)
 
----
+</div>
 
-## Where to start, by role
+## Start in one step
 
-| Who | What they need | Where |
-|---|---|---|
-| Executives and decision-makers | Understand the value delivered | [Business outcomes](#business-outcomes) |
-| DPOs and compliance officers | Understand the regulatory contribution | [EU AI Act Evidence Pack](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/) |
-| CIOs, CTOs and architects | Evaluate the infrastructure | [NeoMundi Technical and Documentation Portal](https://neomundi-io.github.io/neomundi-evidence-gateway/) |
-| Developers and integrators | Connect their systems | [Integration library](https://github.com/neomundi-io/neomundi-integrations) |
-| Auditors and researchers | Examine and reproduce the evidence | [Independent verifier](https://github.com/neomundi-io/neomundi-evidence-gateway/tree/main/verifier) |
+| I want to… | Go |
+| --- | --- |
+| Measure from my AI assistant | [MCP server](https://github.com/neomundi-io/neomundi-measurement-mcp#try-your-first-measurement) |
+| Measure inside my application | [Python SDK](https://github.com/neomundi-io/neomundi-python-sdk#measure) · [REST quickstart](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md) · [Framework integrations](https://github.com/neomundi-io/neomundi-integrations/blob/main/GETTING_STARTED.md) |
+| Verify real evidence, no account needed | [EU AI Act Evidence Pack](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/) |
 
-## Evidence Packs
-
-The first pack, **EU AI Act**, assembles runtime observations, provenance and available evidence into a structured dossier with explicit scope, mappings to a versioned reference framework and documentary limitations.
-
-🟢 **A real example is published, and you can take it apart.**
-**[Interactive demonstration →](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/)** · **[Download & verify →](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/#verify)**
-
-Built from **248 instrumented observations** of a frozen dossier, measured under measurement version `3.5.0`. It carries an executive PDF, a detailed evidence report, the complete machine-readable pack and a SHA-256 manifest. No account, no API key, no billed call.
-
-| What you can check | With what | State |
-|---|---|---|
-| the bytes you downloaded are the bytes published | the SHA-256 manifest — in your browser, or `sha256sum` | 🟢 |
-| the record was emitted by this instrument and is unaltered | `GET /v1/rgc/verify/{request_id}` — **no key, no account** | 🟢 |
-| the archive members are internally consistent | `sha256sum -c checksums.sha256` inside the pack | 🟢 — and it is **not** an origin proof |
-| an independent CLI verifier covers this dossier format | `neomundi-evidence-verify` | 🔴 **not yet** — it reads Evidence *archives*, not the dossier schema |
-
-⚠ **This is a demonstration pack, not a client offer.** It shows the deliverable on a documented, frozen dossier; a client engagement needs its own scope, instrumentation and qualification.
-
-🔴 In that dossier, **0 of the 30 requirements are fully documented by measurement**, and **none of the 30 mappings has been reviewed by a lawyer**. Those are results, stated on the page, not omissions.
-
-ISO and due diligence packs are the next extensions. An Evidence Pack supports audit and compliance work; it is neither a certification nor a declaration of conformity.
-
-## The problem
-
-An AI feature can pass every test and still be impossible to account for.
-
-- **Three weeks later, a customer disputes an answer.** You have a log line, not the behaviour.
-- **Your vendor reports an average.** You cannot tell a measured signal from one that never ran.
-- **An auditor asks for proof.** Everything you can show comes from you, and that is exactly the problem.
-
-NeoMundi keeps the observation, measures the behaviour with its provenance attached, and makes the
-record verifiable by someone who does not trust you.
-
-## What you get, in one journey
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/neomundi-io/.github/main/profile/assets/journey-en-dark.svg">
-    <img alt="NeoMundi product journey in five steps: INSTALL, pip install neomundi; TRACE, one observation per interaction; MEASURE, 5 signals with provenance; VERIFY, hash and signature, no key needed; ACT, export, attest and hand over." src="https://raw.githubusercontent.com/neomundi-io/.github/main/profile/assets/journey-en-light.svg" width="100%">
-  </picture>
-</p>
-
-| Step | What it actually does | Available |
-|---|---|---|
-| **INSTALL** | `pip install neomundi` — one runtime dependency, typed, no host assumed | **Yes** — [PyPI](https://pypi.org/project/neomundi/) |
-| **TRACE** | You instrument your own call. The SDK times it, carries your correlation id, submits the interaction and reports whether the server **recorded** it — not just acknowledged it. | **Yes.** There is no trace-only route: a trace is a measured observation, and it is metered. |
-| **MEASURE** | Five behavioural signals, each with its evaluator fingerprints. A signal that was not measured is **never** published as a number. | **Yes** — [signal semantics](https://github.com/neomundi-io/neomundi-metric-contract) · [what evaluators can and cannot establish](https://github.com/neomundi-io/neomundi-metric-contract/blob/main/EVALUATORS.md) |
-| **VERIFY** | We recompute the canonical hash from the stored observation and verify an Ed25519 signature — through routes that need **no API key**. Archive integrity is checked by a **separate, independent** verifier. | **Yes** — [Evidence](https://github.com/neomundi-io/neomundi-evidence-gateway) · [`neomundi-evidence-verify`](https://pypi.org/project/neomundi-evidence-verify/) |
-| **ACT** | Today: audit, export (PDF / JSON / CSV), signed attestation, hand-over to a third party. | **Yes, for those four.** Thresholds, alerting and SLA monitoring are **not** part of the product. |
-
-**What VERIFY does not mean.** It establishes that a record was emitted by this platform and has not
-been altered. It does **not** establish that an AI answer was true. We keep those two apart on
-purpose, and so should any deck built from this page.
-
-## Quick start
+## Measure in five lines
 
 ```sh
 pip install neomundi
@@ -96,155 +31,44 @@ pip install neomundi
 import os
 from neomundi import NeoMundiClient
 
-with NeoMundiClient(
-    api_key=os.environ["NEOMUNDI_API_KEY"],
-    base_url="https://api.neomundi.io",
-) as client:
-
-    # You call your own model. NeoMundi measures what came back.
+with NeoMundiClient(api_key=os.environ["NEOMUNDI_API_KEY"],
+                    base_url="https://api.neomundi.io") as client:
     with client.trace(model_name="gpt-4o") as t:
         answer, usage = my_llm(question)
-        t.record(prompt=question, response=answer,
-                 token_count=usage.total_tokens)
+        t.record(prompt=question, response=answer, token_count=usage.total_tokens)
 
-    r = t.record_
-    print(r.request_id)                               # the correlation key
-    print(r.result.governance.decision)               # ALLOW / FLAG
-    print(r.result.format_score("g_score"))           # None stays None
-    print(r.result.measured_signals)                  # what was measured
-    print(r.result.unmeasured_signals)                # and why the rest was not
-    print(r.result.get("log_persisted"))              # was it recorded?
+print(t.record_.request_id)          # your verifiable record
+print(t.record_.result.measured_signals)
 ```
 
-Then verify the wire contract the API commits to — **no key, no account, right now**:
+Anyone can then check that record — signature, hash, origin — with no key:
+`GET https://api.neomundi.io/v1/rgc/verify/{request_id}`.
 
-```sh
-curl https://api.neomundi.io/v1/contracts/govern-rest-1.0.json
-```
+## Already on LangChain, LiteLLM, MLflow, OpenTelemetry, Langfuse, Google ADK, n8n, OpenAI Agents or Microsoft Agent Framework?
 
-`token_count` and `latency_ms` are never invented for you: without them nothing is sent.
-[Python SDK](https://github.com/neomundi-io/neomundi-python-sdk) ·
-[Français](https://github.com/neomundi-io/neomundi-python-sdk/blob/main/README_FR.md) ·
-[Known limitations](https://github.com/neomundi-io/neomundi-python-sdk/blob/main/KNOWN_LIMITATIONS.md)
+Plug NeoMundi into the hook your stack already has: `pip install langchain-neomundi`, and you are measuring.
+Every integration carries an evidence level computed in CI from what it actually captures.
+**[See all integrations →](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG.md)**
 
+## Why teams trust NeoMundi
 
-## Already using LangChain, LiteLLM, MLflow, OpenTelemetry, Langfuse, Google ADK, n8n, the OpenAI Agents SDK or the Microsoft Agent Framework?
+- **Signed at the source.** Every observation carries an Ed25519 signature and a canonical hash.
+- **Independently verifiable.** An open-source verifier — [`neomundi-evidence-verify`](https://pypi.org/project/neomundi-evidence-verify/) — checks evidence without us.
+- **Honest numbers.** A signal is published only when it was measured, with its provenance attached.
+- **Audit-ready.** PDF, JSON and CSV exports, signed attestations, and [EU AI Act Evidence Packs](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/) that feed your compliance file.
+- **European infrastructure.** Built on [Infomaniak](https://www.infomaniak.com/) and [OVHcloud](https://startup.ovhcloud.com/); member of [NVIDIA Inception](https://www.nvidia.com/en-us/startups/).
 
-**Integrate with your existing AI stack.** One measurement API. Published integrations. Verifiable evidence.
+## Learn more
 
-You do not write a measurement call per call site. You attach the measurement where your stack
-already has a hook — a callback, a callback handler, a span processor, a trace processor — and the
-observation carries the latency and the token count **that host actually observed**. Nothing is
-invented to fill a gap: a count the provider never published is reported as absent, not as zero.
-
-| Your stack | Package | Evidence |
-|---|---|---|
-| **LangChain** | [`langchain-neomundi`](https://pypi.org/project/langchain-neomundi/) | **E2** |
-| **LiteLLM** | [`litellm-neomundi`](https://pypi.org/project/litellm-neomundi/) | **E2** |
-| **MLflow** | [`mlflow-neomundi`](https://pypi.org/project/mlflow-neomundi/) | **E2** |
-| **Microsoft Agent Framework** | [`agent-framework-neomundi`](https://pypi.org/project/agent-framework-neomundi/) | **E2** |
-| **OpenAI Agents SDK** | [`openai-agents-neomundi`](https://pypi.org/project/openai-agents-neomundi/) | **E2** |
-| **OpenTelemetry** | [`otel-neomundi`](https://pypi.org/project/otel-neomundi/) | **E2** |
-| **Langfuse** | [`langfuse-neomundi`](https://pypi.org/project/langfuse-neomundi/) | **E2** |
-| **Google ADK** | [`adk-neomundi`](https://pypi.org/project/adk-neomundi/) | **E2** |
-| **n8n** | [`n8n-nodes-neomundi`, built from source](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/n8n) | **E2** |
-
-```sh
-pip install langchain-neomundi
-```
-
-The table lists the hosts whose integration carries evidence level **E2**. The library also
-publishes integrations at **E1** (CrewAI); the generated catalogue below holds the full list and
-every level, and it is the only surface that keeps a count.
-
-### Also compatible, via an existing connector — not a separate package
-
-🔴 **Four more tools, each reusing one of the connectors above rather than shipping its own
-package.** A compatibility obtained by reuse gets the same visibility as a dedicated connector, and
-is never presented as an independent package when it is not one — see each entry's own row in the
-[generated catalogue](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG.md)
-for its full evidence and limits. No logo: brand usage terms for these four commercial platforms
-have not been verified — name only, until that is settled.
-
-| Tool | Reuses | Evidence | Status |
-|---|---|---|---|
-| **Credo AI** | OpenTelemetry (`otel-neomundi`) | **E1** | qualified |
-| **Fiddler** | OpenTelemetry (`otel-neomundi`) | **E1** | qualified |
-| **OVHcloud AI Endpoints** | LiteLLM (`litellm-neomundi`) | **E1** | qualified |
-| **ValidMind** | OpenTelemetry (`otel-neomundi`) | **E1** | qualified |
-
-**[→ Full entry for each, with its benefit, its limits and a runnable demo](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG.md)**
-
-**The evidence level is computed, not claimed.** An integration that advertises **E2** carries a
-proof under `evidence/` that CI opens and reads, and whose numbers must agree with what it asserts.
-Otherwise the pull request does not land.
-
-**[Integration library](https://github.com/neomundi-io/neomundi-integrations)** ·
-**[Catalogue](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG.md)** ·
-**[Roadmap of candidate hosts](https://github.com/neomundi-io/neomundi-integrations#future-integrations--roadmap)**
-
-## Architecture and ecosystem
-
-| Component | Role | Start here |
-|---|---|---|
-| **Python SDK** | Transports and exposes measurements. Embeds no threshold and derives no verdict — interpretation stays in your application. | [SDK](https://github.com/neomundi-io/neomundi-python-sdk) · [PyPI](https://pypi.org/project/neomundi/) |
-| **Measurement API** | Measures, persists, exports and signs. REST post-call and SSE generation proxy. | [Runtime Measurement](https://github.com/neomundi-io/neomundi-runtime-measurement) · [Quickstart](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md) |
-| **RGC interoperability contract** | Published JSON interface for transporting signed, versioned runtime measurements to independent consumers. The consumer verifies and applies its own policy; the contract does not grant execution authority. | [RGC contract · schema, examples and verification](https://github.com/neomundi-io/neomundi-measurement-interoperability) |
-| **Integrations** | Attach the measurement where your framework already has a hook. Published packages, each with a *computed* evidence level and its own named refusals. | [Integration library](https://github.com/neomundi-io/neomundi-integrations) · [Catalogue](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG.md) |
-| **MCP** | Access measurement from AI assistants and agent tooling, with response-contract validation. | [Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) · [![Measurement MCP on MCPRush](https://mcprush.com/badge/neomundi-measurement-mcp/compact.svg)](https://mcprush.com/to/neomundi-measurement-mcp?ref=badge) |
-| **Evidence** | Independent verification: archive integrity, artefact links, Ed25519 attestations. Reports what is demonstrated **and what is untested**. | [Evidence gateway](https://github.com/neomundi-io/neomundi-evidence-gateway) · [Verifier guide](https://github.com/neomundi-io/neomundi-evidence-gateway/blob/main/verifier/README.md) |
-| **Station** | Controlled campaigns: run, retain, capture context and provenance, export auditable records. | [Station](https://github.com/neomundi-io/neomundi-station-public) · [Pilot guide](https://github.com/neomundi-io/neomundi-station-public/blob/main/START_HERE.md) |
-| **Control Tower (web)** | Operator interface: live measurement console, consumption, reports, exports, signed contracts. | [Create an account](https://controltower.neomundi.io/welcome) |
-
-How these fit together, with each capability's state and limit:
-**[Product architecture](https://github.com/neomundi-io/.github/blob/main/docs/PRODUCT_ARCHITECTURE.md)** —
-and the audit it is built on, claim by claim:
-**[Functional audit, 2026-11-15](https://github.com/neomundi-io/.github/blob/main/docs/V2_FUNCTIONAL_AUDIT_2026-11-15.md)**.
-
-## Business outcomes
-
-| Use case | State | What it rests on |
-|---|---|---|
-| **AUDIT** — reconstitute, examine, prove | **Available today** | A retrievable observation, per-signal provenance, PDF / JSON / CSV export, and two public verification routes that need no key |
-| **SLA** — monitor, qualify deviations | **Roadmap** | The raw material exists; there is no threshold engine, no alerting and no drift measure. Not a product today. |
-| **EU AI Act** — document technical evidence | **Demonstration pack available** · client offer in preparation | Observations, provenance and signed contracts; structured dossier without a compliance verdict. [See it, download it, verify it](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/). |
-
-Signal qualification and extended evaluator testing are development directions, not features.
-Measurements support human oversight and technical decisions; they are not certification of truth
-or legal compliance.
-
-## Start here
-
-**1. [Get an API key](https://controltower.neomundi.io/welcome)** → **2. [Install the SDK](https://pypi.org/project/neomundi/)** → **3. [Run your first measurement](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md)**
-
-**Explore further:** [Use cases and pilots](https://github.com/neomundi-io/neomundi-use-cases) ·
-[Experimental qualification](https://github.com/neomundi-io/neomundi-metrology-validation) ·
-[Exchange contracts](https://github.com/neomundi-io/neomundi-measurement-interoperability) ·
-[Hugging Face · NeoMundi Research](https://huggingface.co/neomundi-research) ·
-[AI Observatory](https://github.com/neomundi-io/neomundi-ai-observatory)
-
-**Governance and data:** [AI Act & GDPR operational evidence](https://github.com/neomundi-io/ai-act-rgpd) ·
-[Data protection and confidentiality](https://github.com/neomundi-io/neomundi-io-data-protection).
-Data flows and retention depend on the integration and deployment path.
-
-**Discuss a pilot:** [contact@neomundi.io](mailto:contact@neomundi.io)
-
-## Infrastructure and programme support
-
-NeoMundi benefits from infrastructure and startup-program support:
-
-- [Infomaniak](https://www.infomaniak.com/) — infrastructure partner.
-- [OVHcloud Startup Program](https://startup.ovhcloud.com/) — programme participant.
-- [NVIDIA Inception](https://www.nvidia.com/en-us/startups/) — programme member.
-
-These relationships do not imply certification or endorsement of scientific results.
+[Product architecture](https://github.com/neomundi-io/.github/blob/main/docs/PRODUCT_ARCHITECTURE.md) ·
+[Use cases](https://github.com/neomundi-io/neomundi-use-cases) ·
+[Evidence gateway](https://github.com/neomundi-io/neomundi-evidence-gateway) ·
+[Station](https://station.neomundi.org/) ·
+[Data protection](https://github.com/neomundi-io/neomundi-io-data-protection) ·
+[All repositories](https://github.com/orgs/neomundi-io/repositories)
 
 <div align="center">
 
-**[Explore NeoMundi](https://neomundi.io)** · **[Use cases](https://github.com/neomundi-io/neomundi-use-cases)** · **[Discuss a pilot](mailto:contact@neomundi.io)**
-
-**Sophisticated technology.**  
-**Simple experience.**  
-**Verifiable evidence.**
+**[Get your API key](https://controltower.neomundi.io/welcome)** · **[Discuss a pilot](mailto:contact@neomundi.io)** · **[neomundi.io](https://neomundi.io)**
 
 </div>
