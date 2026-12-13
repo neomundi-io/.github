@@ -6,13 +6,19 @@
 
 Mesurez le comportement de vos systèmes d’IA en production et générez des preuves vérifiables.
 
-[![Créer une clé API — 500 observations offertes](https://img.shields.io/static/v1?label=API&message=500%20observations%20offertes&color=1d4ed8&style=flat)](https://controltower.neomundi.io/welcome)
-
-[Démarrer](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md) · [Intégrer](https://github.com/neomundi-io/neomundi-integrations/blob/main/README_FR.md) · [Vérifier les preuves](https://github.com/neomundi-io/neomundi-evidence-gateway/blob/main/README.fr.md) · [Cas d’usage](https://github.com/neomundi-io/neomundi-use-cases/blob/main/README_FR.md)
-
-[SDK Python](https://github.com/neomundi-io/neomundi-python-sdk/blob/main/README_FR.md) · [Station](https://github.com/neomundi-io/neomundi-station-public/blob/main/README.fr.md) · [Tous les dépôts](https://github.com/orgs/neomundi-io/repositories)
-
 </div>
+
+## Choisissez votre point de départ
+
+| Je veux… | Par où commencer |
+| --- | --- |
+| Mesurer depuis un assistant | [Essayer une mesure avec le MCP](https://github.com/neomundi-io/neomundi-measurement-mcp/blob/main/README_FR.md#essayer-une-première-mesure) |
+| Intégrer la mesure à mon application | [Première mesure REST](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md) · [SDK Python](https://github.com/neomundi-io/neomundi-python-sdk/blob/main/README_FR.md#measure) · [Intégrations](https://github.com/neomundi-io/neomundi-integrations/blob/main/GETTING_STARTED.md) |
+| Explorer une campagne ou vérifier une preuve | [Ouvrir Station](https://station.neomundi.org/) · [Voir un Evidence Pack vérifiable sans compte](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/) |
+
+[Cas d’usage](https://github.com/neomundi-io/neomundi-use-cases/blob/main/README_FR.md) · [Tous les dépôts](https://github.com/orgs/neomundi-io/repositories)
+
+[![Créer une clé API — 500 observations offertes](https://img.shields.io/static/v1?label=API&message=500%20observations%20offertes&color=1d4ed8&style=flat)](https://controltower.neomundi.io/welcome)
 
 ---
 
