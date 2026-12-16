@@ -4,10 +4,13 @@
 
 # NeoMundi
 
-**Trust your AI in production. Prove it to anyone.**
+**Measure the behavior of your AI systems in production.**
 
-NeoMundi measures every AI interaction at runtime and turns it into signed evidence
-that your customers, auditors and regulators can verify themselves.
+A single measurement can inform your operational rules, your evaluations, and your verifiable audit evidence.
+
+See how it works in the Apple example. Follow a response from review to the evaluation verdict, then verify the signed record.
+
+**[See one measurement, three benefits](https://github.com/neomundi-io/neomundi-use-cases/blob/main/evidence/one-measure-three-results/README.md#apple)**
 
 [![Get an API key — 500 free observations](https://img.shields.io/static/v1?label=API&message=500%20free%20observations&color=1d4ed8&style=flat)](https://controltower.neomundi.io/welcome)
 
@@ -37,12 +40,11 @@ with NeoMundiClient(api_key=os.environ["NEOMUNDI_API_KEY"],
         answer, usage = my_llm(question)
         t.record(prompt=question, response=answer, token_count=usage.total_tokens)
 
-print(t.record_.request_id)          # your verifiable record
+print(t.record_.request_id)          # measurement ID
 print(t.record_.result.measured_signals)
 ```
 
-Anyone can then check that record — signature, hash, origin — with no key:
-`GET https://api.neomundi.io/v1/rgc/verify/{request_id}`.
+Use that ID to [request the signed contract](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md#2-request-the-signed-interoperability-contract). Once the contract has been issued, anyone can verify its signature and digest without a key using `GET https://api.neomundi.io/v1/rgc/verify/{request_id}`.
 
 ## Already on LangChain, LiteLLM, MLflow, OpenTelemetry, Langfuse, Google ADK, n8n, OpenAI Agents or Microsoft Agent Framework?
 
@@ -52,7 +54,7 @@ Every integration carries an evidence level computed in CI from what it actually
 
 ## Why teams trust NeoMundi
 
-- **Signed at the source.** Every observation carries an Ed25519 signature and a canonical hash.
+- **Signed evidence from your measurements.** An issued RGC contract carries an Ed25519 signature and a canonical hash.
 - **Independently verifiable.** An open-source verifier — [`neomundi-evidence-verify`](https://pypi.org/project/neomundi-evidence-verify/) — checks evidence without us.
 - **Honest numbers.** A signal is published only when it was measured, with its provenance attached.
 - **Audit-ready.** PDF, JSON and CSV exports, signed attestations, and [EU AI Act Evidence Packs](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/) that feed your compliance file.
