@@ -4,10 +4,13 @@
 
 # NeoMundi
 
-**Faites confiance à votre IA en production. Prouvez-le à qui vous voulez.**
+**Mesurez le comportement de vos IA en production.**
 
-NeoMundi mesure chaque interaction IA en temps réel et la transforme en preuve signée,
-que vos clients, auditeurs et régulateurs vérifient eux-mêmes.
+Une même mesure alimente vos règles de pilotage, vos évaluations et vos dossiers de preuves vérifiables.
+
+Ici, nous vous montrons comment cela fonctionne sur le cas Apple. Suivez une réponse depuis sa mise en revue jusqu’au verdict, puis vérifiez la pièce signée.
+
+**[Voir une mesure, trois bénéfices](https://github.com/neomundi-io/neomundi-use-cases/blob/main/evidence/one-measure-three-results/README_FR.md#apple)**
 
 [![Créer une clé API — 500 observations offertes](https://img.shields.io/static/v1?label=API&message=500%20observations%20offertes&color=1d4ed8&style=flat)](https://controltower.neomundi.io/welcome)
 
@@ -37,12 +40,11 @@ with NeoMundiClient(api_key=os.environ["NEOMUNDI_API_KEY"],
         answer, usage = my_llm(question)
         t.record(prompt=question, response=answer, token_count=usage.total_tokens)
 
-print(t.record_.request_id)          # votre enregistrement vérifiable
+print(t.record_.request_id)          # identifiant de la mesure
 print(t.record_.result.measured_signals)
 ```
 
-N'importe qui peut ensuite contrôler cet enregistrement (signature, empreinte, origine) sans clé :
-`GET https://api.neomundi.io/v1/rgc/verify/{request_id}`.
+À partir de cet identifiant, [demandez l’émission du contrat signé](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md#2-request-the-signed-interoperability-contract). Le contrat émis, chacun peut vérifier sa signature et son empreinte sans clé avec `GET https://api.neomundi.io/v1/rgc/verify/{request_id}`.
 
 ## Déjà sur LangChain, LiteLLM, MLflow, OpenTelemetry, Langfuse, Google ADK, n8n, OpenAI Agents ou Microsoft Agent Framework ?
 
@@ -52,7 +54,7 @@ Chaque intégration porte un niveau de preuve calculé en CI à partir de ce qu'
 
 ## Pourquoi les équipes font confiance à NeoMundi
 
-- **Signé à la source.** Chaque observation porte une signature Ed25519 et une empreinte canonique.
+- **Des preuves signées à partir de vos mesures.** Le contrat RGC émis porte une signature Ed25519 et une empreinte canonique.
 - **Vérifiable sans nous.** Un vérificateur open source, [`neomundi-evidence-verify`](https://pypi.org/project/neomundi-evidence-verify/), contrôle les preuves de façon indépendante.
 - **Des chiffres honnêtes.** Un signal n'est publié que s'il a été mesuré, avec sa provenance.
 - **Prêt pour l'audit.** Exports PDF, JSON et CSV, attestations signées, et [Evidence Packs EU AI Act](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/) qui alimentent votre dossier de conformité.
