@@ -10,6 +10,8 @@ short_description: Independent, signed runtime measurement of AI behavior
 
 # NeoMundi measures. You decide.
 
+[![Verified AI Evidence — by NeoMundi](https://raw.githubusercontent.com/neomundi-io/neomundi-verified-ai-evidence/main/assets/badge/verified-ai-evidence-dark.svg)](https://neomundi.io/verified-ai-evidence/)
+
 **NeoMundi enriches existing observability with independent, signed and verifiable behavioral
 measurement.**
 
@@ -54,7 +56,7 @@ Or call the instrument directly from Python:
 pip install neomundi
 ```
 
-`neomundi` **2.2.0** (PyPI, 2026-11-26, Apache-2.0) declares `measurement_version` **3.5.0**
+`neomundi` **2.3.0** (PyPI, 2026-12-13, Apache-2.0) declares `measurement_version` **3.5.0**
 verified on REST, and makes `token_count` and `latency_ms` optional — a metric your host never
 published is **named as absent** rather than substituted with a zero the server would read as the
 most favourable value. REST and SSE both passed live qualification on 2026-11-26.
@@ -63,6 +65,8 @@ most favourable value. REST and SSE both passed live qualification on 2026-11-26
 ## Reproduce a verification
 
 No account, no API key, no network, no cost. Python standard library only — Python 3.11+.
+Prefer a browser? [Try the interactive demo](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/)
+first — same verifier, nothing to install.
 
 ```sh
 pip install neomundi-evidence-verify
@@ -79,7 +83,7 @@ neomundi-evidence verify verifier/conformance/fixtures/A-valid/A-05-archive-vali
 neomundi-evidence verify verifier/conformance/fixtures/D-tampered/D-10-archive-member-tampered/archive.zip
 ```
 
-Observed with verifier **0.2.0**, conformance corpus **1.3.0**, protocol `evidence-protocol/1`
+Observed with verifier **0.4.2**, conformance corpus **1.3.0**, protocol `evidence-protocol/1`
 revision `1.0.0-rc.1`:
 
 ```
@@ -166,7 +170,7 @@ Source is public and inspectable on GitHub.
 
 | Repository | What it is | Licence |
 |---|---|---|
-| [neomundi-python-sdk](https://github.com/neomundi-io/neomundi-python-sdk) | Python client, REST and SSE · `neomundi` 2.2.0 | Apache-2.0 |
+| [neomundi-python-sdk](https://github.com/neomundi-io/neomundi-python-sdk) | Python client, REST and SSE · `neomundi` 2.3.0 | Apache-2.0 |
 | [neomundi-integrations](https://github.com/neomundi-io/neomundi-integrations) | Current integration catalogue, with an evidence level for each host | Apache-2.0 |
 | [neomundi-evidence-gateway](https://github.com/neomundi-io/neomundi-evidence-gateway) | Public verifier and gateway for execution evidence packages | Apache-2.0 |
 | [neomundi-ai-observatory](https://github.com/neomundi-io/neomundi-ai-observatory) | Open entry point for the AI Observatory | Apache-2.0 |
@@ -244,6 +248,7 @@ These are properties of the instrument, not disclaimers appended to it.
 [live demo](https://neomundi.io/demo/) ·
 [neomundi.org](https://neomundi.org) — research ·
 [station.neomundi.org](https://station.neomundi.org) — live Station ·
+[Verified AI Evidence badge](https://github.com/neomundi-io/neomundi-verified-ai-evidence) — reference and conditions of use ·
 [data protection](https://github.com/neomundi-io/neomundi-io-data-protection) ·
 [contact@neomundi.io](mailto:contact@neomundi.io)
 
