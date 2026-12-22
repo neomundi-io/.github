@@ -41,7 +41,8 @@ pip install langchain-neomundi
 ```
 
 NeoMundi is listed in [LangChain's official integrations directory](https://docs.langchain.com/oss/python/integrations/providers/all_providers)
-— a page we do not control, not a compatibility claim we make about ourselves.
+and on the [Dify plugin marketplace](https://marketplace.dify.ai/plugins/neomundi/neomundi)
+— pages we do not control, not compatibility claims we make about ourselves.
 
 **The evidence level is computed, not claimed.** An integration advertising **E2** carries a proof
 under `evidence/` that CI opens and reads, and whose numbers must agree with what it asserts —
