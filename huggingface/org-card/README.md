@@ -11,6 +11,7 @@ short_description: Independent, signed runtime measurement of AI behavior
 # NeoMundi measures. You decide.
 
 [![Verified AI Evidence — by NeoMundi](https://raw.githubusercontent.com/neomundi-io/neomundi-verified-ai-evidence/main/assets/badge/verified-ai-evidence-dark.svg)](https://neomundi.io/verified-ai-evidence/)
+[![Get an API key — 500 free observations](https://img.shields.io/static/v1?label=API&message=500%20free%20observations&color=1d4ed8&style=flat)](https://controltower.neomundi.io/welcome)
 
 **NeoMundi enriches existing observability with independent, signed and verifiable behavioral
 measurement.**
