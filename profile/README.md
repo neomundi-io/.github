@@ -59,10 +59,12 @@ Every integration carries an evidence level computed in CI from what it actually
 - **Honest numbers.** A signal is published only when it was measured, with its provenance attached.
 - **Audit-ready.** PDF, JSON and CSV exports, signed attestations, and [EU AI Act Evidence Packs](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/) that feed your compliance file.
 - **European infrastructure.** Built on [Infomaniak](https://www.infomaniak.com/) and [OVHcloud](https://startup.ovhcloud.com/); member of [NVIDIA Inception](https://www.nvidia.com/en-us/startups/).
+- **Listed where the ecosystem already looks.** NeoMundi appears in [LangChain's official integrations directory](https://docs.langchain.com/oss/python/integrations/providers/all_providers) — a page we do not control, not a compatibility claim we make about ourselves.
 
 ## Learn more
 
 [Product architecture](https://github.com/neomundi-io/.github/blob/main/docs/PRODUCT_ARCHITECTURE.md) ·
+[Specification family](https://github.com/neomundi-io/.github/blob/main/docs/SPECIFICATION.md) ·
 [Use cases](https://github.com/neomundi-io/neomundi-use-cases) ·
 [Evidence gateway](https://github.com/neomundi-io/neomundi-evidence-gateway) ·
 [Station](https://station.neomundi.org/) ·
