@@ -40,6 +40,9 @@ Use one measurement API with your existing stack. The [integration catalogue](ht
 pip install langchain-neomundi
 ```
 
+NeoMundi is listed in [LangChain's official integrations directory](https://docs.langchain.com/oss/python/integrations/providers/all_providers)
+— a page we do not control, not a compatibility claim we make about ourselves.
+
 **The evidence level is computed, not claimed.** An integration advertising **E2** carries a proof
 under `evidence/` that CI opens and reads, and whose numbers must agree with what it asserts —
 otherwise the pull request does not land. The scale runs E0 (nothing probative) to E3
@@ -183,7 +186,9 @@ Source is public and inspectable on GitHub.
 
 Contracts: [metric contract](https://github.com/neomundi-io/neomundi-metric-contract) ·
 [measurement interoperability (RGC)](https://github.com/neomundi-io/neomundi-measurement-interoperability) ·
-[interpretation contract](https://github.com/neomundi-io/interpretation-contract)
+[interpretation contract](https://github.com/neomundi-io/interpretation-contract) ·
+all four, versioned and independently verifiable, as one family:
+[specification index](https://github.com/neomundi-io/.github/blob/main/docs/SPECIFICATION.md)
 
 **Reuse terms differ per repository, and the list above says which.** The SDK, the integration
 library, the Evidence gateway and the AI Observatory are Apache-2.0. The repositories marked *not
