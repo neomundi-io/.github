@@ -40,9 +40,11 @@ Use one measurement API with your existing stack. The [integration catalogue](ht
 pip install langchain-neomundi
 ```
 
-NeoMundi is listed in [LangChain's official integrations directory](https://docs.langchain.com/oss/python/integrations/providers/all_providers)
-and on the [Dify plugin marketplace](https://marketplace.dify.ai/plugins/neomundi/neomundi)
-— pages we do not control, not compatibility claims we make about ourselves.
+NeoMundi is listed in [LangChain's official integrations directory](https://docs.langchain.com/oss/python/integrations/providers/all_providers),
+on the [Dify plugin marketplace](https://marketplace.dify.ai/plugins/neomundi/neomundi), and in the
+official [Model Context Protocol registry](https://registry.modelcontextprotocol.io) — also browsable
+on [glama.ai](https://glama.ai/mcp/servers/neomundi-io/neomundi-measurement-mcp) — pages we do not
+control, not compatibility claims we make about ourselves.
 
 **The evidence level is computed, not claimed.** An integration advertising **E2** carries a proof
 under `evidence/` that CI opens and reads, and whose numbers must agree with what it asserts —
