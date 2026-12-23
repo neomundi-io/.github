@@ -21,6 +21,7 @@ Ici, nous vous montrons comment cela fonctionne sur le cas Apple. Suivez une ré
 | Je veux… | Accès |
 | --- | --- |
 | Mesurer depuis mon assistant IA | [Serveur MCP](https://github.com/neomundi-io/neomundi-measurement-mcp/blob/main/README_FR.md#essayer-une-première-mesure) |
+| Vérifier le nombre de jetons dans un workflow n8n auto-hébergé | [Installer le nœud NeoMundi depuis npm](https://www.npmjs.com/package/n8n-nodes-neomundi) · [Essayer sans clé API](https://github.com/neomundi-io/neomundi-integrations/blob/main/integrations/n8n/README_FR.md) |
 | Mesurer dans mon application | [SDK Python](https://github.com/neomundi-io/neomundi-python-sdk/blob/main/README_FR.md#measure) · [Démarrage REST](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md) · [Intégrations](https://github.com/neomundi-io/neomundi-integrations/blob/main/GETTING_STARTED.md) |
 | Vérifier une vraie preuve, sans compte | [Evidence Pack EU AI Act](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/) |
 
@@ -46,11 +47,15 @@ print(t.record_.result.measured_signals)
 
 À partir de cet identifiant, [demandez l’émission du contrat signé](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md#2-request-the-signed-interoperability-contract). Le contrat émis, chacun peut vérifier sa signature et son empreinte sans clé avec `GET https://api.neomundi.io/v1/rgc/verify/{request_id}`.
 
-## Déjà sur LangChain, LiteLLM, MLflow, OpenTelemetry, Langfuse, Google ADK, n8n, OpenAI Agents ou Microsoft Agent Framework ?
+## Reliez vos outils à NeoMundi
 
-Branchez NeoMundi sur le point d'accroche que votre stack possède déjà : `pip install langchain-neomundi`, et vous mesurez.
-Chaque intégration porte un niveau de preuve calculé en CI à partir de ce qu'elle capture réellement.
-**[Voir toutes les intégrations →](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG.md)**
+**n8n auto-hébergé.** Installez `n8n-nodes-neomundi` dans **Settings → Community nodes**. Placez NeoMundi après l’appel au modèle et laissez **Submit** désactivé. Vous pouvez vérifier si le fournisseur a indiqué le nombre de jetons avant tout envoi à NeoMundi. Le nœud signale les décomptes absents ou estimés.
+
+**LangChain.** Installez le connecteur avec `pip install langchain-neomundi`.
+
+Le catalogue couvre aussi LiteLLM, MLflow, OpenTelemetry, Langfuse, Google ADK, OpenAI Agents et Microsoft Agent Framework. Il précise ce que chaque connecteur mesure, le niveau de preuve et ce que vous pouvez essayer sans clé.
+
+**[Voir toutes les intégrations →](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG_FR.md)**
 
 ## Pourquoi les équipes font confiance à NeoMundi
 
