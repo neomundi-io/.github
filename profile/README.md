@@ -21,6 +21,7 @@ See how it works in the Apple example. Follow a response from review to the eval
 | I want to… | Go |
 | --- | --- |
 | Measure from my AI assistant | [MCP server](https://github.com/neomundi-io/neomundi-measurement-mcp#try-your-first-measurement) |
+| Check token usage in a self-hosted n8n workflow | [Get the NeoMundi node on npm](https://www.npmjs.com/package/n8n-nodes-neomundi) · [Try it without an API key](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/n8n) |
 | Measure inside my application | [Python SDK](https://github.com/neomundi-io/neomundi-python-sdk#measure) · [REST quickstart](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md) · [Framework integrations](https://github.com/neomundi-io/neomundi-integrations/blob/main/GETTING_STARTED.md) |
 | Verify real evidence, no account needed | [EU AI Act Evidence Pack](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/) |
 
@@ -46,10 +47,14 @@ print(t.record_.result.measured_signals)
 
 Use that ID to [request the signed contract](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md#2-request-the-signed-interoperability-contract). Once the contract has been issued, anyone can verify its signature and digest without a key using `GET https://api.neomundi.io/v1/rgc/verify/{request_id}`.
 
-## Already on LangChain, LiteLLM, MLflow, OpenTelemetry, Langfuse, Google ADK, n8n, OpenAI Agents or Microsoft Agent Framework?
+## Connect your existing tools
 
-Plug NeoMundi into the hook your stack already has: `pip install langchain-neomundi`, and you are measuring.
-Every integration carries an evidence level computed in CI from what it actually captures.
+**Self-hosted n8n.** Install `n8n-nodes-neomundi` under **Settings → Community nodes**. Add NeoMundi after a model call and leave **Submit** off. You can check whether the provider returned a token count before sending anything to NeoMundi. The node flags missing or estimated counts.
+
+**LangChain.** Install the connector with `pip install langchain-neomundi`.
+
+The catalog also covers LiteLLM, MLflow, OpenTelemetry, Langfuse, Google ADK, OpenAI Agents and Microsoft Agent Framework. It shows what each connector captures, its evidence level and what you can try without a key.
+
 **[See all integrations →](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG.md)**
 
 ## Why teams trust NeoMundi
