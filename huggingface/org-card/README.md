@@ -13,9 +13,9 @@ short_description: Open research infrastructure for AI measurement
 [![Verified AI Evidence — by NeoMundi](https://raw.githubusercontent.com/neomundi-io/neomundi-verified-ai-evidence/main/assets/badge/verified-ai-evidence-dark.svg)](https://neomundi.io/verified-ai-evidence/)
 [![Get an API key — 500 free observations](https://img.shields.io/static/v1?label=API&message=500%20free%20observations&color=1d4ed8&style=flat)](https://controltower.neomundi.io/welcome)
 
-## Our research infrastructure is open. Experiment, measure, reproduce and challenge our findings.
+## Our research infrastructure is open. Create your account, experiment, measure, reproduce and challenge our findings.
 
-**[Start measuring — free API key](https://controltower.neomundi.io/welcome)** ·
+**[Create your account — 500 free observations](https://controltower.neomundi.io/welcome)** ·
 **[Station — live observatory](https://station.neomundi.org)** ·
 **[Use-case catalogue](https://station.neomundi.org/cas-usage.html)** ·
 **[GitHub — source of truth](https://github.com/neomundi-io)** ·
