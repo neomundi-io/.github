@@ -11,6 +11,21 @@ NeoMundi mesure les réponses de vos systèmes d’IA et vous aide à les confro
 [Voir le test sur dix réservations fictives](https://github.com/neomundi-io/neomundi-use-cases/blob/main/evidence/n8n/README_FR.md) · [Essayer avec 500 observations offertes, sans carte](https://controltower.neomundi.io/welcome)
 
 </div>
+---
+
+### L'infrastructure NeoMundi est ouverte à la recherche. Créez votre compte, expérimentez, mesurez, reproduisez et challengez nos résultats.
+
+**[Créer votre compte](https://controltower.neomundi.io/welcome)** ·
+**[Station — l'observatoire en direct](https://station.neomundi.org)** ·
+**[Catalogue des cas d'usage](https://station.neomundi.org/cas-usage.html)** ·
+**[Catalogue des connecteurs](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG_FR.md)** ·
+**[Datasets sur Hugging Face](https://huggingface.co/neomundi-research)**
+
+Rejouez une vérification sans compte et sans réseau, relancez la preuve d'un connecteur et
+dites-nous si son niveau ne tient pas, ou mesurez un corpus publié avec votre propre pile et
+publiez ce que vous observez — y compris un désaccord. **E3 veut dire reproduit indépendamment par
+un tiers, et seul un tiers peut l'accorder.**
+
 
 <a id="commencez-en-une-étape"></a>
 <a id="reliez-vos-outils-à-neomundi"></a>
