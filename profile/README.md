@@ -11,6 +11,21 @@ NeoMundi measures AI responses and helps you compare them with source records. E
 [See the test on ten simulated bookings](https://github.com/neomundi-io/neomundi-use-cases/blob/main/evidence/n8n/README.md) · [Try 500 free observations without a card](https://controltower.neomundi.io/welcome)
 
 </div>
+---
+
+### Our research infrastructure is open. Create your account, experiment, measure, reproduce and challenge our findings.
+
+**[Create your account](https://controltower.neomundi.io/welcome)** ·
+**[Station — live observatory](https://station.neomundi.org)** ·
+**[Use-case catalogue](https://station.neomundi.org/cas-usage.html)** ·
+**[Connector catalogue](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG.md)** ·
+**[Datasets on Hugging Face](https://huggingface.co/neomundi-research)**
+
+Reproduce a verification with no account and no network, re-run a connector's evidence and tell us
+if its level does not hold, or measure a published corpus with your own stack and publish what you
+observe — including a disagreement. **E3 means independently reproduced by a third party, and only
+a third party can grant it.**
+
 
 <a id="start-in-one-step"></a>
 <a id="connect-your-existing-tools"></a>
