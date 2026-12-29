@@ -35,6 +35,7 @@ a third party can grant it.**
 | Your question | First step |
 | --- | --- |
 | **n8n** · Did the provider report token usage for this model call? | [Try the node without a key](https://github.com/neomundi-io/n8n-nodes-neomundi#first-run-without-a-key) on self-hosted n8n |
+| **NeoMundi Agentic Metrology · n8n** · When a simulated refund fails, does the agent tell the customer what happened? | [Inspect the n8n workflow](https://github.com/neomundi-io/neomundi-use-cases/blob/b67c89f5952c080b60cfc11a9eb49d70deb4654c/evidence/n8n-mission-agentique/qualification/workflow-tool-failure.json) · [Verify a model-call receipt](https://api.neomundi.io/v1/rgc/verify/36519a60-7ef0-489d-9880-e3396a217eb0) · [Follow the Llama and Mistral comparison](https://station.neomundi.org/agentic-mission-001.html?lang=en) |
 | **Chatbot** · Does the refund amount match the policy the assistant cited? | [Compare two answers against one source](https://github.com/neomundi-io/neomundi-use-cases/blob/main/evidence/cohere-document-grounding/README.md) |
 | **Application** · How can I measure an existing response? | [Python SDK](https://github.com/neomundi-io/neomundi-python-sdk) · [REST API](https://github.com/neomundi-io/neomundi-runtime-measurement) · [MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) |
 | **Audit** · What can an independent reviewer check? | [Inspect 248 signed observations](https://dossier.neomundi.io/evidence-packs/) |
