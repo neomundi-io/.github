@@ -15,6 +15,7 @@ short_description: Open research infrastructure for AI measurement
 
 ## Our research infrastructure is open. Create your account, experiment, measure, reproduce and challenge our findings.
 
+**[AI Evidence Lab — run the verifier in your browser](https://huggingface.co/spaces/neomundi-research/ai-evidence-lab)** ·
 **[Create your account — 500 free observations](https://controltower.neomundi.io/welcome)** ·
 **[Station — live observatory](https://station.neomundi.org)** ·
 **[Use-case catalogue](https://station.neomundi.org/cas-usage.html)** ·
@@ -97,8 +98,16 @@ most favourable value. REST and SSE both passed live qualification on 2026-11-26
 ## Reproduce a verification
 
 No account, no API key, no network, no cost. Python standard library only — Python 3.11+.
-Prefer a browser? [Try the interactive demo](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/)
-first — same verifier, nothing to install.
+
+**Prefer a browser? Nothing to install:** the
+[**AI Evidence Lab**](https://huggingface.co/spaces/neomundi-research/ai-evidence-lab) on this
+profile runs **this same wheel** — fetched from PyPI and checked against the digest PyPI itself
+declares — on an intact and a tampered archive from the conformance corpus, and prints the
+verifier's own output and exit code. It runs in *your* browser, through Pyodide; no server of ours
+is involved, and nothing you load there leaves your machine. Separately, the
+[EU AI Act Evidence Pack demonstration](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/)
+browses a published pack and recomputes its SHA-256 in the browser — a different tool, on different
+material.
 
 ```sh
 pip install neomundi-evidence-verify
@@ -313,10 +322,12 @@ This profile exists so that the work can be **contested with evidence**, and thr
 to anyone — no account, no agreement, no permission:
 
 1. **Reproduce a verification.** `pip install neomundi-evidence-verify`, clone the public
-   conformance corpus, run the commands above. If your exit codes differ from the ones printed on
-   this card, that is a finding — open an issue on
+   conformance corpus, run the commands above — or open the
+   [AI Evidence Lab](https://huggingface.co/spaces/neomundi-research/ai-evidence-lab) and install
+   nothing at all. If your exit codes differ from the ones printed on this card, that is a
+   finding — open an issue on
    [neomundi-evidence-gateway](https://github.com/neomundi-io/neomundi-evidence-gateway/issues)
-   with the versions you ran.
+   with the versions you ran, or a thread in the Lab's **Community** tab.
 2. **Challenge a measurement or a qualification.** Every connector's evidence level is backed by a
    proof under `evidence/` that CI reads. Re-run it. If an **E2** does not hold on your machine, or
    if you think the level is generous for what was actually recorded, say so on
@@ -380,6 +391,7 @@ These are properties of the instrument, not disclaimers appended to it.
 ## Links
 
 [github.com/neomundi-io](https://github.com/neomundi-io) — source of truth ·
+[AI Evidence Lab](https://huggingface.co/spaces/neomundi-research/ai-evidence-lab) — the verifier, in your browser ·
 [datasets on this profile](https://huggingface.co/neomundi-research) ·
 [Station use-case catalogue](https://station.neomundi.org/cas-usage.html) ·
 [neomundi.io](https://neomundi.io) — platform ·
