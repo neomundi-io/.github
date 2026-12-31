@@ -4,7 +4,7 @@
 
 # Measuring and overseeing AI systems and agents
 
-Discover how teams measure the behavior of their AI systems and agents to oversee them. NeoMundi automatically produces the technical evidence teams need for quality control and audits.
+Discover how teams measure and oversee their AI systems and agents and demonstrate how they behave. NeoMundi automatically produces technical evidence for audits, insurance assessments, quality checks and regulatory compliance reviews.
 
 Every figure, piece of evidence and capability presented here can be verified.
 
