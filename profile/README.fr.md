@@ -8,29 +8,11 @@ Découvrez comment les métiers mesurent, pilotent et prouvent le comportement d
 
 Chaque chiffre, chaque preuve et chaque capacité présentés ici peuvent être vérifiés.
 
+Nos domaines couvrent la cybersécurité des IA, le shadow IT lié aux usages d’IA, l’observabilité, le pilotage des agents IA et des workflows, la fiabilité des réponses et le suivi des dérives, la finance, la banque et la fintech, l’IA moléculaire, le secteur public, l’assurance, les ressources humaines et le recrutement, la santé, les logiciels en ligne (SaaS) et les modèles d’IA généralistes.
+
 [Catalogue des capacités](https://github.com/neomundi-io/neomundi-capability-registry) · [Catalogue des connecteurs](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG_FR.md) · [Cas d’usage](https://github.com/neomundi-io/neomundi-use-cases/blob/main/README_FR.md)
 
 </div>
-
-## Domaines couverts
-
-| Domaine | Ce que l’on peut examiner |
-| --- | --- |
-| Cybersécurité des IA | Lorsqu’un assistant refuse une demande, quel contrôle de sécurité est intervenu ? |
-| Shadow IT et usages d’IA non autorisés | Quels services d’IA apparaissent dans les journaux réseau et à quel utilisateur ou appareil peut-on rattacher leur utilisation ? |
-| Observabilité | Comment retrouver la mesure d’un appel à l’IA dans les traces d’une application et distinguer un décompte de jetons mesuré d’une estimation ? |
-| IA agentique et automatisation des workflows | Quel agent a appelé le modèle et la réservation qu’il annonce figure-t-elle dans le système de réservation ? |
-| Fiabilité des réponses et suivi des dérives | La réponse correspond-elle au document cité et que devient cet écart quand on répète la mesure ? |
-| Finance, banque et fintech | FinRobot conserve-t-il le caractère provisoire d’un chiffre après un calcul ? Un scénario bancaire illustre aussi la justification d’un refus de crédit. |
-| IA moléculaire | Peut-on retrouver l’origine d’un résultat et les traces nécessaires pour reproduire une expérience ? |
-| Secteur public | Une même question administrative reçoit-elle une réponse cohérente au fil des essais avec OpenGateLLM ? |
-| Assurance | Un tutoriel montre comment détecter le retrait d’une observation dans un dossier de preuves signé. |
-| Ressources humaines et recrutement | Un scénario illustre comment comparer le résumé d’un entretien aux notes du recruteur. |
-| Santé | Un scénario illustre comment choisir les réponses médicales à relire après une mise à jour du modèle. |
-| Logiciels en ligne (SaaS) | Un scénario examine si un changement de fournisseur d’IA modifie la consigne donnée au client. |
-| Modèles d’IA généralistes | Un scénario montre comment relier des essais à la version précise du modèle livré. |
-
-[Explorer les cas sur Station et consulter le statut de chaque fiche](https://station.neomundi.org/cas-usage.html)
 
 ## Cas d’usage · Réservations avec n8n
 
