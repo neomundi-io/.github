@@ -4,7 +4,7 @@
 
 # Mesurer et piloter les IA et les agents IA
 
-Découvrez comment les métiers mesurent le comportement de leurs IA et de leurs agents IA pour les piloter. NeoMundi produit automatiquement les preuves techniques nécessaires au contrôle qualité et à l’audit.
+Découvrez comment les métiers mesurent, pilotent et prouvent le comportement de leurs IA et de leurs agents. NeoMundi produit automatiquement des preuves techniques pour les audits, les dossiers d’assurance, les contrôles qualité et les évaluations de conformité réglementaire.
 
 Chaque chiffre, chaque preuve et chaque capacité présentés ici peuvent être vérifiés.
 
