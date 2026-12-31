@@ -2,11 +2,13 @@
 
 [![Français](https://img.shields.io/badge/FR-Fran%C3%A7ais-2563eb?style=flat-square)](https://github.com/neomundi-io/.github/blob/main/profile/README.fr.md) · [![English](https://img.shields.io/badge/EN-English-2563eb?style=flat-square)](https://github.com/neomundi-io/.github/blob/main/profile/README.md)
 
-# Pilotage des IA et des agents IA
+# Mesurer et piloter les IA et les agents IA
 
-Découvrez comment, grâce à NeoMundi, les métiers mesurent le comportement des IA et des agents IA dans leur secteur, du contrôle qualité à l’audit.
+Découvrez comment les métiers mesurent le comportement de leurs IA et de leurs agents IA pour les piloter. NeoMundi produit automatiquement les preuves techniques nécessaires au contrôle qualité et à l’audit.
 
-[Catalogue des capacités](https://github.com/neomundi-io/neomundi-capability-registry) · [Cas d’usage](https://github.com/neomundi-io/neomundi-use-cases/blob/main/README_FR.md) · [Catalogue des connecteurs](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG_FR.md)
+Cybersécurité · Shadow IA · Observabilité · Finance · IA moléculaire
+
+[Catalogue des capacités](https://github.com/neomundi-io/neomundi-capability-registry) · [Catalogue des connecteurs](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG_FR.md) · [Cas d’usage](https://github.com/neomundi-io/neomundi-use-cases/blob/main/README_FR.md)
 
 </div>
 
