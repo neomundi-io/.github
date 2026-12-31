@@ -8,7 +8,9 @@ Découvrez comment les métiers mesurent, pilotent et prouvent le comportement d
 
 Chaque chiffre, chaque preuve et chaque capacité présentés ici peuvent être vérifiés.
 
-Nos domaines couvrent la cybersécurité des IA, le shadow IT lié aux usages d’IA, l’observabilité, le pilotage des agents IA et des workflows, la fiabilité des réponses et le suivi des dérives, la finance, la banque et la fintech, l’IA moléculaire, le secteur public, l’assurance, les ressources humaines et le recrutement, la santé, les logiciels en ligne (SaaS) et les modèles d’IA généralistes.
+**Usages** · Cybersécurité des IA · Shadow IT lié aux usages d’IA · Observabilité · Pilotage des agents IA et des workflows · Fiabilité des réponses et suivi des dérives
+
+**Secteurs et domaines d’application** · Finance, banque et fintech · IA moléculaire · Secteur public · Assurance · Ressources humaines et recrutement · Santé · Logiciels en ligne (SaaS) · Modèles d’IA généralistes
 
 [Catalogue des capacités](https://github.com/neomundi-io/neomundi-capability-registry) · [Catalogue des connecteurs](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG_FR.md) · [Cas d’usage](https://github.com/neomundi-io/neomundi-use-cases/blob/main/README_FR.md)
 

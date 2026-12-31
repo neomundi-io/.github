@@ -8,7 +8,9 @@ Discover how teams measure and oversee their AI systems and agents and demonstra
 
 Every figure, piece of evidence and capability presented here can be verified.
 
-Our domains span AI cybersecurity, shadow IT involving AI use, observability, oversight of AI agents and workflows, answer reliability and drift monitoring, finance, banking and fintech, molecular AI, the public sector, insurance, human resources and recruitment, healthcare, software as a service (SaaS) and general-purpose AI models.
+**Uses** · AI cybersecurity · AI use in shadow IT · Observability · Oversight of AI agents and workflows · Answer reliability and drift monitoring
+
+**Sectors and application areas** · Finance, banking and fintech · Molecular AI · Public sector · Insurance · Human resources and recruitment · Healthcare · Software as a service (SaaS) · General-purpose AI models
 
 [Capability catalogue](https://github.com/neomundi-io/neomundi-capability-registry) · [Connector catalogue](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG.md) · [Use cases](https://github.com/neomundi-io/neomundi-use-cases)
 
