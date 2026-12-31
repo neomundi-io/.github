@@ -6,6 +6,8 @@
 
 Découvrez comment les métiers mesurent le comportement de leurs IA et de leurs agents IA pour les piloter. NeoMundi produit automatiquement les preuves techniques nécessaires au contrôle qualité et à l’audit.
 
+Chaque chiffre, chaque preuve et chaque capacité présentés ici peuvent être vérifiés.
+
 Cybersécurité · Shadow IA · Observabilité · Finance · IA moléculaire
 
 [Catalogue des capacités](https://github.com/neomundi-io/neomundi-capability-registry) · [Catalogue des connecteurs](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG_FR.md) · [Cas d’usage](https://github.com/neomundi-io/neomundi-use-cases/blob/main/README_FR.md)
