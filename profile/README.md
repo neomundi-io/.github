@@ -8,11 +8,29 @@ Discover how teams measure and oversee their AI systems and agents and demonstra
 
 Every figure, piece of evidence and capability presented here can be verified.
 
-Cybersecurity · Shadow AI · Observability · Finance · Molecular AI
-
 [Capability catalogue](https://github.com/neomundi-io/neomundi-capability-registry) · [Connector catalogue](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG.md) · [Use cases](https://github.com/neomundi-io/neomundi-use-cases)
 
 </div>
+
+## Domains covered
+
+| Domain | What you can examine |
+| --- | --- |
+| AI cybersecurity | When an assistant refuses a request, which security control intervened? |
+| Shadow IT and unauthorized AI use | Which AI services appear in network logs, and which user or device can their use be traced to? |
+| Observability | How do you find the measurement for a model call in application traces and distinguish a measured token count from an estimate? |
+| AI agents and workflow automation | Which agent called the model, and does the booking it announced appear in the reservation system? |
+| Answer reliability and drift monitoring | Does the answer match its cited source, and what happens to the discrepancy when you repeat the measurement? |
+| Finance, banking and fintech | Does FinRobot preserve the provisional status of a figure after a calculation? A banking scenario also illustrates how to document the reasons for a credit refusal. |
+| Molecular AI | Can you trace a result to its origin and find the records needed to reproduce an experiment? |
+| Public sector | Does the same administrative question receive consistent answers across OpenGateLLM trials? |
+| Insurance | A tutorial shows how to detect a missing observation in a signed evidence package. |
+| Human resources and recruitment | A scenario illustrates how to compare an interview summary with the recruiter's notes. |
+| Healthcare | A scenario illustrates how to select medical answers for review after a model update. |
+| Software as a service (SaaS) | A scenario examines whether switching AI providers changes the instructions a customer receives. |
+| General-purpose AI models | A scenario shows how to link tests to the specific model version delivered. |
+
+[Explore the use cases on Station and check the status of each case](https://station.neomundi.org/cas-usage.html?lang=en)
 
 ## Use case · Bookings with n8n
 
