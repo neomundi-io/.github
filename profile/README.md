@@ -6,6 +6,8 @@
 
 Discover how teams measure the behavior of their AI systems and agents to oversee them. NeoMundi automatically produces the technical evidence teams need for quality control and audits.
 
+Every figure, piece of evidence and capability presented here can be verified.
+
 Cybersecurity · Shadow AI · Observability · Finance · Molecular AI
 
 [Capability catalogue](https://github.com/neomundi-io/neomundi-capability-registry) · [Connector catalogue](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG.md) · [Use cases](https://github.com/neomundi-io/neomundi-use-cases)
