@@ -2,15 +2,20 @@
 
 [![English](https://img.shields.io/badge/EN-English-2563eb?style=flat-square)](https://github.com/neomundi-io/.github/blob/main/profile/README.md) · [![Français](https://img.shields.io/badge/FR-Fran%C3%A7ais-2563eb?style=flat-square)](https://github.com/neomundi-io/.github/blob/main/profile/README.fr.md)
 
-# NeoMundi
+# Overseeing AI systems and agents
 
-**Your AI assistant confirmed a booking. Did it appear in the reservation system?**
+Discover how teams use NeoMundi to measure the behavior of AI systems and agents in their sector, from quality control to audit.
 
-NeoMundi measures AI responses and helps you compare them with source records. Export a signed record so someone else can check its integrity.
-
-[See the test on ten simulated bookings](https://github.com/neomundi-io/neomundi-use-cases/blob/main/evidence/n8n/README.md) · [Try 500 free observations without a card](https://controltower.neomundi.io/welcome)
+[Capability catalogue](https://github.com/neomundi-io/neomundi-capability-registry) · [Use cases](https://github.com/neomundi-io/neomundi-use-cases) · [Connector catalogue](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG.md)
 
 </div>
+
+## Use case · Bookings with n8n
+
+Your AI assistant confirmed a booking. Did it appear in the reservation system?
+
+[See the test on ten simulated bookings](https://github.com/neomundi-io/neomundi-use-cases/blob/main/evidence/n8n/README.md)
+
 ---
 
 ### Our research infrastructure is open. Create your account, experiment, measure, reproduce and challenge our findings.
