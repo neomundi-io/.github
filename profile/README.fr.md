@@ -2,15 +2,20 @@
 
 [![Français](https://img.shields.io/badge/FR-Fran%C3%A7ais-2563eb?style=flat-square)](https://github.com/neomundi-io/.github/blob/main/profile/README.fr.md) · [![English](https://img.shields.io/badge/EN-English-2563eb?style=flat-square)](https://github.com/neomundi-io/.github/blob/main/profile/README.md)
 
-# NeoMundi
+# Pilotage des IA et des agents IA
 
-**Votre assistant a confirmé une réservation. A-t-elle vraiment été enregistrée ?**
+Découvrez comment, grâce à NeoMundi, les métiers mesurent le comportement des IA et des agents IA dans leur secteur, du contrôle qualité à l’audit.
 
-NeoMundi mesure les réponses de vos systèmes d’IA et vous aide à les confronter aux faits. Vous pouvez ensuite exporter un enregistrement signé et le faire vérifier par un tiers.
-
-[Voir le test sur dix réservations fictives](https://github.com/neomundi-io/neomundi-use-cases/blob/main/evidence/n8n/README_FR.md) · [Essayer avec 500 observations offertes, sans carte](https://controltower.neomundi.io/welcome)
+[Catalogue des capacités](https://github.com/neomundi-io/neomundi-capability-registry) · [Cas d’usage](https://github.com/neomundi-io/neomundi-use-cases/blob/main/README_FR.md) · [Catalogue des connecteurs](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG_FR.md)
 
 </div>
+
+## Cas d’usage · Réservations avec n8n
+
+Votre assistant a confirmé une réservation. A-t-elle vraiment été enregistrée ?
+
+[Voir le test sur dix réservations fictives](https://github.com/neomundi-io/neomundi-use-cases/blob/main/evidence/n8n/README_FR.md)
+
 ---
 
 ### L'infrastructure NeoMundi est ouverte à la recherche. Créez votre compte, expérimentez, mesurez, reproduisez et challengez nos résultats.
