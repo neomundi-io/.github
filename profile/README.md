@@ -4,13 +4,11 @@
 
 # Measuring and overseeing AI systems and agents
 
-Discover how teams measure and oversee their AI systems and agents and demonstrate how they behave. NeoMundi automatically produces technical evidence for audits, insurance assessments, quality checks and regulatory compliance reviews.
+NeoMundi measures, oversees and demonstrates how AI systems and their agents behave. It automatically produces technical evidence for audits, insurance assessments, quality checks and regulatory compliance reviews.
 
-Every figure, piece of evidence and capability presented here can be verified.
+Every piece of evidence and every capability presented here can be verified.
 
-**Uses** · AI cybersecurity · AI use in shadow IT · Observability · Oversight of AI agents and workflows · Answer reliability and drift monitoring
-
-**Sectors and application areas** · Finance, banking and fintech · Molecular AI · Public sector · Insurance · Human resources and recruitment · Healthcare · Software as a service (SaaS) · General-purpose AI models
+Cybersecurity · Shadow AI · Finance · Agentic AI · Insurance · Molecular AI
 
 [Capability catalogue](https://github.com/neomundi-io/neomundi-capability-registry) · [Connector catalogue](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG.md) · [Use cases](https://github.com/neomundi-io/neomundi-use-cases)
 

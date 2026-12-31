@@ -4,13 +4,11 @@
 
 # Mesurer et piloter les IA et les agents IA
 
-Découvrez comment les métiers mesurent, pilotent et prouvent le comportement de leurs IA et de leurs agents. NeoMundi produit automatiquement des preuves techniques pour les audits, les dossiers d’assurance, les contrôles qualité et les évaluations de conformité réglementaire.
+NeoMundi mesure, pilote et prouve le comportement des IA et de leurs agents. NeoMundi produit automatiquement des preuves techniques pour les audits, les dossiers d’assurance, les contrôles qualité et les évaluations de conformité réglementaire.
 
-Chaque chiffre, chaque preuve et chaque capacité présentés ici peuvent être vérifiés.
+Chaque preuve et chaque capacité présentées ici peuvent être vérifiées.
 
-**Usages** · Cybersécurité des IA · Shadow IT lié aux usages d’IA · Observabilité · Pilotage des agents IA et des workflows · Fiabilité des réponses et suivi des dérives
-
-**Secteurs et domaines d’application** · Finance, banque et fintech · IA moléculaire · Secteur public · Assurance · Ressources humaines et recrutement · Santé · Logiciels en ligne (SaaS) · Modèles d’IA généralistes
+Cybersécurité · Shadow IA · Finance · Agentique · Assurance · IA moléculaire
 
 [Catalogue des capacités](https://github.com/neomundi-io/neomundi-capability-registry) · [Catalogue des connecteurs](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG_FR.md) · [Cas d’usage](https://github.com/neomundi-io/neomundi-use-cases/blob/main/README_FR.md)
 
