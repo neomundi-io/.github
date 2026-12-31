@@ -2,11 +2,13 @@
 
 [![English](https://img.shields.io/badge/EN-English-2563eb?style=flat-square)](https://github.com/neomundi-io/.github/blob/main/profile/README.md) · [![Français](https://img.shields.io/badge/FR-Fran%C3%A7ais-2563eb?style=flat-square)](https://github.com/neomundi-io/.github/blob/main/profile/README.fr.md)
 
-# Overseeing AI systems and agents
+# Measuring and overseeing AI systems and agents
 
-Discover how teams use NeoMundi to measure the behavior of AI systems and agents in their sector, from quality control to audit.
+Discover how teams measure the behavior of their AI systems and agents to oversee them. NeoMundi automatically produces the technical evidence teams need for quality control and audits.
 
-[Capability catalogue](https://github.com/neomundi-io/neomundi-capability-registry) · [Use cases](https://github.com/neomundi-io/neomundi-use-cases) · [Connector catalogue](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG.md)
+Cybersecurity · Shadow AI · Observability · Finance · Molecular AI
+
+[Capability catalogue](https://github.com/neomundi-io/neomundi-capability-registry) · [Connector catalogue](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG.md) · [Use cases](https://github.com/neomundi-io/neomundi-use-cases)
 
 </div>
 
