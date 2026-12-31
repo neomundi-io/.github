@@ -8,7 +8,14 @@ pinned: false
 short_description: Open research infrastructure for AI measurement
 ---
 
-# NeoMundi measures. You decide.
+# Measuring AI systems and agents
+
+**NeoMundi measures how AI systems and their agents behave, helping you steer them and produce verifiable technical evidence.**
+
+[Explore the connectors](https://github.com/neomundi-io/neomundi-integrations/blob/main/CATALOG.md), run a workflow and check what happened at each step.
+
+- **What can you use the evidence for?** Document an audit, support an insurance or compliance review, or track a service-level agreement (SLA).
+- **Where can you measure?** Use the catalogue to find connectors relevant to cybersecurity, Shadow AI, observability, finance and healthcare. Each entry describes its tested scope.
 
 [![Verified AI Evidence — by NeoMundi](https://raw.githubusercontent.com/neomundi-io/neomundi-verified-ai-evidence/main/assets/badge/verified-ai-evidence-dark.svg)](https://neomundi.io/verified-ai-evidence/)
 [![Get an API key — 500 free observations](https://img.shields.io/static/v1?label=API&message=500%20free%20observations&color=1d4ed8&style=flat)](https://controltower.neomundi.io/welcome)
